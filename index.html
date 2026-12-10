@@ -42,7 +42,6 @@
       min-height: 100vh;
     }
 
-    /* Contenedor Editorial Principal */
     .editorial-sheet {
       max-width: 980px;
       margin: 0 auto;
@@ -53,7 +52,6 @@
       overflow: visible;
     }
 
-    /* Barra Superior */
     .top-bar {
       background-color: var(--terracotta);
       padding: 14px 28px;
@@ -113,7 +111,6 @@
       box-shadow: 2px 2px 0 var(--ink);
     }
 
-    /* Hero Section */
     .hero {
       padding: 46px 32px 38px;
       text-align: center;
@@ -166,7 +163,6 @@
       box-shadow: 3px 3px 0 var(--ink);
     }
 
-    /* Decoraciones Flotantes */
     .sticker-asterisk {
       position: absolute;
       font-size: 2rem;
@@ -206,7 +202,6 @@
       transform: rotate(-12deg);
     }
 
-    /* Sello Circular */
     .circular-badge {
       width: 68px;
       height: 68px;
@@ -230,7 +225,6 @@
       transform: rotate(-10deg);
     }
 
-    /* Separadores tipo Ajedrez */
     .checker-wrapper {
       position: relative;
       width: 100%;
@@ -262,7 +256,6 @@
       background-position: 0 0, 0 14px, 14px -14px, -14px 0;
     }
 
-    /* Sección Licuadora */
     .blender-zone {
       padding: 44px 32px 48px;
       display: grid;
@@ -383,7 +376,6 @@
       flex-shrink: 0;
     }
 
-    /* Caja para agregar nuevo ingrediente / tema principal */
     .custom-ingredient-box {
       background: var(--paper-bg);
       border: 2px dashed var(--ink);
@@ -505,7 +497,6 @@
       box-shadow: 2px 2px 0 var(--ink);
     }
 
-    /* Tarjeta Lateral de Licuadora Animada */
     .blender-showcase {
       background-color: #DDF0F4;
       border: var(--border-ink);
@@ -523,13 +514,13 @@
       background-color: var(--lavender);
       border: 1.5px solid var(--ink);
       border-radius: 50%;
-      width: 52px;
-      height: 52px;
+      width: 56px;
+      height: 56px;
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 900;
-      font-size: 0.65rem;
+      font-size: 0.62rem;
       line-height: 1.05;
       transform: rotate(12deg);
     }
@@ -568,7 +559,18 @@
       color: var(--terracotta);
     }
 
-    /* Sección Mostaza: Resultado Licuado ("WHAT'S THE RECIPE?") */
+    .mix-meta-tag {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--periwinkle);
+      border: 1.5px solid var(--ink);
+      border-radius: 8px;
+      padding: 4px 9px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
     .mustard-output-section {
       background-color: var(--mustard);
       padding: 46px 32px 54px;
@@ -693,7 +695,6 @@
       background-color: var(--paper-bg);
     }
 
-    /* Tarjetas Visuales (Reel / Carrusel / Post) */
     .visual-slides-list {
       display: flex;
       flex-direction: column;
@@ -814,7 +815,6 @@
       display: block;
     }
 
-    /* Footer Editorial */
     .editorial-footer {
       padding: 36px 32px 42px;
       display: flex;
@@ -849,7 +849,6 @@
       font-weight: 700;
     }
 
-    /* Toast de Copiado */
     .toast {
       position: fixed;
       bottom: 24px;
@@ -878,48 +877,42 @@
 <body>
 
   <main class="editorial-sheet">
-    <!-- Barra Superior -->
     <header class="top-bar">
       <div class="brand-logo">
         <span class="brand-crest">CS</span>
         <span>skinner<span style="color: var(--lime);">mix</span></span>
       </div>
       <nav class="top-nav-tags" aria-label="Pilares Skinner">
-        <span>preescolar a prepa</span>
-        <span>incorporada unam</span>
-        <span>trilingüe</span>
+        <span>foco preescolar (1 año+)</span>
+        <span>trilingüe &amp; cómputo</span>
+        <span>tradicional y cálido</span>
       </nav>
       <div class="top-pill">ciclo 2026–2027</div>
     </header>
 
-    <!-- Hero -->
     <section class="hero">
       <span class="sticker-asterisk st-1">✱</span>
       <span class="sticker-asterisk st-2">✳</span>
 
-      <p class="hero-kicker">trae la estrategia, nosotros ponemos la chispa creativa.</p>
+      <p class="hero-kicker">línea tradicional, cálida y humanista • sin memes ni modas pasajeras.</p>
       <h1 class="hero-title">
         LA <span class="hl-pink">LICUADORA REVOLTOSA</span>
         <span class="hl-blue">MIXADORA MÁGICA</span> DE TEMAS SKINNER
       </h1>
-      <div class="hero-subpill">40 años formando mentes creativas • Leoncio aprobado 🦁</div>
+      <div class="hero-subpill">Permutaciones creativas • Leoncio en pantalla • Valores y trilingualidad</div>
     </section>
 
-    <!-- Separador Ajedrez 1 + Sello -->
     <div class="checker-wrapper">
       <div class="circular-badge">
-        100% ADN<br/>COLEGIO<br/>SKINNER
+        ADN<br/>TRADICIONAL<br/>SKINNER
       </div>
       <div class="checkerboard-blue"></div>
     </div>
 
-    <!-- Sticker Lateral -->
     <div class="sticker-oval oval-right">¡a licuar!</div>
 
-    <!-- Zona de Control de la Licuadora -->
     <section class="blender-zone">
       <div class="control-panel">
-        <!-- Paso 1: Tema -->
         <div class="step-label">
           <span class="step-num">1</span>
           <span>Elige el ingrediente principal (Tema)</span>
@@ -941,9 +934,24 @@
             <span class="choice-icon">🚀</span>
             <span>Invertir en educación</span>
           </button>
+          <button type="button" class="choice-btn" data-topic="preescolar">
+            <span class="choice-icon">🧸</span>
+            <span>Preescolar (desde 1 año)</span>
+          </button>
+          <button type="button" class="choice-btn" data-topic="emprendedores">
+            <span class="choice-icon">💡</span>
+            <span>Emprendedores a Finanzas</span>
+          </button>
+          <button type="button" class="choice-btn" data-topic="computacion">
+            <span class="choice-icon">💻</span>
+            <span>Cómputo y certificaciones</span>
+          </button>
+          <button type="button" class="choice-btn" data-topic="navidad">
+            <span class="choice-icon">🎄</span>
+            <span>Festivales (16 y 17 dic)</span>
+          </button>
         </div>
 
-        <!-- Agregar nuevo tema personalizado -->
         <div class="custom-ingredient-box">
           <label class="custom-ingredient-label" for="customTopicInput">
             ✨ ¿Se te ocurrió un tema nuevo? Agrégalo a la licuadora:
@@ -954,7 +962,7 @@
               id="customTopicInput"
               class="custom-topic-input"
               maxlength="42"
-              placeholder="Ej. Robótica y STEAM, Deportes, Arte, Becas..."
+              placeholder="Ej. Música y artes, Lectura en familia, Huertos..."
             />
             <button type="button" class="add-topic-btn" id="addCustomTopicBtn">
               + Añadir tema
@@ -962,7 +970,6 @@
           </div>
         </div>
 
-        <!-- Paso 2: Formato Visual -->
         <div class="step-label">
           <span class="step-num">2</span>
           <span>Elige cómo lo vamos a servir (Formato)</span>
@@ -986,32 +993,30 @@
           </button>
         </div>
 
-        <!-- Paso 3: Jarabe principal -->
         <div class="step-label">
           <span class="step-num">3</span>
           <span>Jarabe principal de tu elección:</span>
         </div>
         <div class="tone-bar">
           <select id="angleSelect" class="tone-select" aria-label="Jarabe principal de tu elección">
-            <option value="academico">Académico (Excelencia e incorporación UNAM)</option>
-            <option value="emocional">Emocional y comunidad (Recuerdos y familia Skinner)</option>
+            <option value="academico">Académico</option>
+            <option value="emocional">Emocional y comunidad</option>
             <option value="mejores_hijos">Perspectiva de "Lo mejor para los hijos"</option>
             <option value="aspiracional">Aspiracional, sólo los mejores estudian en Skinner</option>
             <option value="mejor_futuro">Apuesta por un mejor futuro</option>
-            <option value="valores">Valores (Formación humana y principios sólidos)</option>
-            <option value="disciplina">Disciplina (Constancia, hábitos y estructura)</option>
-            <option value="alumnos_excelencia">Alumnos de excelencia (Alto rendimiento y logros)</option>
+            <option value="valores">Valores</option>
+            <option value="disciplina">Disciplina</option>
+            <option value="alumnos_excelencia">Alumnos de excelencia</option>
           </select>
         </div>
 
         <button type="button" class="blend-cta" id="blendBtn">
-          <span>⚡ ¡Licuar y mezclar copy mágico!</span>
+          <span>⚡ ¡Licuar permutación creativa!</span>
         </button>
       </div>
 
-      <!-- Showcase Visual de la Licuadora -->
       <aside class="blender-showcase">
-        <div class="blender-tag">0%<br/>CLICHÉS</div>
+        <div class="blender-tag">0%<br/>MEMES</div>
         <div class="blender-svg-wrap" id="blenderGraphic" aria-hidden="true">
           <svg viewBox="0 0 180 210" width="165" height="195" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect x="44" y="140" width="92" height="52" rx="14" fill="#DE6834" stroke="#3B281E" stroke-width="4"/>
@@ -1031,39 +1036,37 @@
         </div>
 
         <div class="recipe-summary-box" id="recipeSummary">
-          <strong>Mezcla lista:</strong><br/>
+          <strong>Mezcla activa:</strong><br/>
           Tema: <span id="sumTopic">Inscripciones</span><br/>
           Formato: <span id="sumFormat">Reel (Portada + Rodaje)</span><br/>
-          Jarabe: <span id="sumAngle">Académico</span>
+          Jarabe: <span id="sumAngle">Académico</span><br/>
+          <span class="mix-meta-tag" id="mixCounterTag">Permutación #1 • Enfoque cálido y humanista</span>
         </div>
       </aside>
     </section>
 
-    <!-- Sección Mostaza de Resultados -->
     <section class="mustard-output-section" id="resultsSection">
       <div class="section-pill-header">
         <h2 class="section-pill-title">¿CUÁL ES LA RECETA DE HOY?</h2>
       </div>
 
       <div class="output-grid">
-        <!-- Columna 1: Copy Listo para Publicar -->
         <article class="recipe-card">
           <div>
             <div class="card-top-meta">
               <span class="card-asterisk" style="color: var(--terracotta);">✱</span>
               <span class="card-badge" id="copyBadge">COPY PARA REEL • INSCRIPCIONES</span>
             </div>
-            <h3 class="card-heading">Copy listo para Instagram / Facebook</h3>
+            <h3 class="card-heading">Copy listo para Instagram</h3>
             <div class="copy-output-box" id="generatedCopy"></div>
           </div>
 
           <div class="action-row">
             <button type="button" class="mini-btn" id="copyTextBtn">📋 Copiar Copy</button>
-            <button type="button" class="mini-btn secondary" id="remixBtn">🎲 Otra variación</button>
+            <button type="button" class="mini-btn secondary" id="remixBtn">🎲 Otra permutación</button>
           </div>
         </article>
 
-        <!-- Columna 2: Dirección de Arte / Portada / Carrusel / Guía de Rodaje -->
         <article class="recipe-card">
           <div>
             <div class="card-top-meta">
@@ -1081,22 +1084,20 @@
       </div>
     </section>
 
-    <!-- Separador Ajedrez Oscuro -->
     <div class="checkerboard-dark"></div>
 
-    <!-- Sticker Oval Izquierdo -->
     <div class="sticker-oval oval-left">skinner!</div>
 
-    <!-- Footer Editorial -->
     <footer class="editorial-footer">
       <div class="footer-headline">
-        ¿CANSADO DE COPIES ESCOLARES ABURRIDOS QUE NADIE LEE?
+        TRADICIÓN, CALIDEZ Y FORMACIÓN HUMANA QUE CONSTRUYE FAMILIAS.
       </div>
       <div class="footer-pills">
-        <span class="dna-chip">🎓 Prepa UNAM</span>
-        <span class="dna-chip">🇬🇧🇫🇷 Cambridge &amp; Francés</span>
-        <span class="dna-chip">🦁 Leoncio</span>
-        <span class="dna-chip">🏛️ 40 años CDMX</span>
+        <span class="dna-chip">🧸 Preescolar 1 año+</span>
+        <span class="dna-chip">💡 Emprendedores → Finanzas</span>
+        <span class="dna-chip">💻 Cómputo desde 3° Preescolar</span>
+        <span class="dna-chip">🎄 Festivales 16 y 17 Dic (Match)</span>
+        <span class="dna-chip">🦁 Leoncio en pantalla</span>
       </div>
     </footer>
   </main>
@@ -1107,1001 +1108,468 @@
     (function () {
       'use strict';
 
-      var BASE_DATABASE = {
+      /* REGLAS EDITORIALES INTERNAS:
+         1. Leoncio NUNCA aparece en el copy sugerido (es recurso visual en pantalla).
+         2. Olga y su seguimiento NUNCA aparecen en el copy sugerido.
+         3. Se integran de forma orgánica y variada los ejes temáticos clave de Skinner:
+            - Los retos del futuro / herramientas para enfrentar los retos del mañana
+            - La preparación es clave
+            - Ser trilingüe crea oportunidades / Educación trilingüe / formación trilingüe
+            - Alumnos que necesitan herramientas que puedan aplicar dentro y fuera del salón de clases
+            - Comunidad que los acompaña desde maternal hasta preparatoria (en rotación ocasional)
+            - Profesores que impulsan a nuestros estudiantes a llegar más lejos
+            - Elegir una escuela también es elegir el futuro de tus hijos
+            - Tecnología que impulsa el aprendizaje
+            - Formación desde preescolar hasta preparatoria, ¡con incorporación a la UNAM! (en rotación puntual)
+            - Excelencia académica y una educación trilingüe que abre puertas a nuevas oportunidades
+            - Herramientas para que nuestros alumnos comprendan y desarrollen sus habilidades
+            - Llamados como "¡No dejes pasar la oportunidad de formar parte de nuestra comunidad!",
+              "¡Construimos juntos un futuro lleno de posibilidades!",
+              "Ven a conocer el Colegio Skinner y sé parte de nuestra comunidad.",
+              "Asegura tu lugar en nuestra comunidad Skinner." */
+
+      var TOPIC_META = {
         inscripciones: {
           label: 'Inscripciones',
-          angles: {
-            academico: [
-              {
-                copy: "🎓✨ ¡El puente hacia el futuro profesional de tus hijos empieza hoy!\n\nEn Colegio Skinner abrimos inscripciones desde Maternal y Preescolar hasta Preparatoria incorporada a la UNAM. Un entorno con alta estructura, tecnología educativa y excelencia académica donde cada etapa suma.\n\n📩 Envíanos un DM y agenda tu visita personalizada para conocer nuestras instalaciones.\n\n#ColegioSkinner #InscripcionesAbiertas #PreparatoriaUNAM #EducaciónDeExcelencia #ComunidadSkinner",
-                reelCover: "TU FUTURO EMPIEZA EN SKINNER",
-                reelSub: "Inscripciones abiertas • Maternal a Prepa UNAM",
-                reelShoot: {
-                  location: "Entrada principal / Fachada institucional y recorrido hacia salón de clases de Preparatoria (interior).",
-                  characters: "2 alumnos de Preparatoria con uniforme impecable (blazer/suéter con escudo CS), 1 docente en pizarrón interactivo y aparición breve de Leoncio.",
-                  shotStyle: "Plano secuencia en gimbal con movimiento fluido hacia adelante (push-in) + transiciones rápidas (whip-pan) entre niveles educativos.",
-                  script: "0-3s (Gancho en fachada): Alumno camina a cámara sonriendo y señala el escudo: 'Si buscas una escuela donde sí te preparen para la universidad...'\n3-9s (Interior salón): Corte dinámico al aula interactiva con docente explicando y alumnos participando.\n9-15s (Cierre en patio techado): Leoncio choca los cinco con los alumnos. Texto en pantalla: 'Inscripciones abiertas • Agenda tu visita por DM'."
-                },
-                post: {
-                  img: "Fotografía luminosa de alumnos de distintos niveles (preescolar, primaria y preparatoria) sonriendo juntos en el patio techado con el uniforme oficial y el escudo del Colegio Skinner.",
-                  text: "DE LAS PRIMERAS LETRAS A LA PREPA UNAM • INSCRIPCIONES ABIERTAS"
-                },
-                c2: [
-                  { img: "Niños de preescolar explorando material didáctico en un aula llena de luz con su maestra.", text: "SU PRIMERA GRAN AVENTURA COMIENZA AQUÍ" },
-                  { img: "Jóvenes de preparatoria con uniforme oficial frente a pizarrón interactivo y escudo institucional.", text: "HASTA PREPARATORIA INCORPORADA A LA UNAM • AGENDA TU VISITA" }
-                ],
-                c4: [
-                  { img: "Fachada o patio principal del Colegio Skinner con alumnos llegando felices.", text: "UN MISMO LUGAR PARA CRECER EN CADA ETAPA" },
-                  { img: "Alumnos de primaria trabajando en equipo en el laboratorio de cómputo.", text: "TECNOLOGÍA E INNOVACIÓN DESDE LOS PRIMEROS AÑOS" },
-                  { img: "Estudiantes de preparatoria en clase interactiva con enfoque universitario.", text: "PREPARATORIA CON INCORPORACIÓN A LA UNAM" },
-                  { img: "Mascota Leoncio junto a familia recorriendo las instalaciones del colegio.", text: "INSCRIPCIONES ABIERTAS 2026–2027 • ENVÍA UN DM" }
-                ]
-              }
-            ],
-            emocional: [
-              {
-                copy: "🏫💙 Hay lugares donde se aprende, y hay lugares donde se crean recuerdos que duran para siempre.\n\nImagina que tu hijo pueda crecer, hacer amigos de toda la vida y construir su futuro en un mismo lugar: desde sus primeros pasos en Maternal hasta el gran salto a la Preparatoria.\n\n✨ ¡Inscripciones abiertas! Escríbenos por DM y ven a sentir lo que significa ser parte de la Comunidad Skinner.\n\n#ColegioSkinner #ComunidadSkinner #OrgulloSkinner #InscripcionesAbiertas #VidaEscolar",
-                reelCover: "EL LUGAR DONDE CRECEN SUS MEJORES RECUERDOS",
-                reelSub: "De Maternal a Prepa • Comunidad Skinner",
-                reelShoot: {
-                  location: "Patio central con velaria, pasillo de lockers y cancha deportiva (exterior techado e interior).",
-                  characters: "Un niño de preescolar y un joven de preparatoria (representando el paso del tiempo), compañeros riendo en el recreo y una mamá/papá observando orgullosos.",
-                  shotStyle: "Cámara en mano suave con luz cálida natural, planos medios emotivos y corte de transición tipo 'match cut' de pequeño a grande.",
-                  script: "0-4s (Gancho emotivo): Toma cercana de un niño pequeño abrochándose su suéter Skinner; al girar, hace match-cut con un alumno de Prepa.\n4-10s (Desarrollo): Montaje en cámara lenta (60fps) de risas en el patio, abrazos entre amigos y juegos.\n10-15s (Cierre): Ambos saludan juntos frente al escudo. Texto: 'Inscripciones abiertas • Agenda tu visita'."
-                },
-                post: {
-                  img: "Composición emotiva de alumnos abrazados sonriendo en el recreo con luz cálida y el escudo de Colegio Skinner en la esquina.",
-                  text: "MÁS QUE UNA ESCUELA, SU SEGUNDA CASA • INSCRIPCIONES ABIERTAS"
-                },
-                c2: [
-                  { img: "Pequeños de maternal/preescolar chocando las manos con una sonrisa genuina.", text: "AQUÍ HACEN AMIGOS PARA TODA LA VIDA" },
-                  { img: "Graduados de preparatoria con birrete acompañados de sus papás en el campus.", text: "ACOMPAÑAMOS CADA PASO DE SU HISTORIA • INSCRÍBELOS HOY" }
-                ],
-                c4: [
-                  { img: "Alumno entrando por primera vez al salón con una gran sonrisa.", text: "EL INICIO DE UNA HISTORIA INOLVIDABLE" },
-                  { img: "Compañeros compartiendo risas en las áreas verdes y patio techado.", text: "UN AMBIENTE SEGURO, CERCANO Y FAMILIAR" },
-                  { img: "40 años de tradición: collage estilo retro-moderno de generaciones Skinner.", text: "40 AÑOS FORMANDO GENERACIONES EN CDMX" },
-                  { img: "Invitación visual con Leoncio señalando un botón de calendario.", text: "VEN A CONOCERNOS • AGENDA TU CITA POR DM" }
-                ]
-              }
-            ],
-            mejores_hijos: [
-              {
-                copy: "👨‍👩‍👧‍👦✨ Como mamá o papá, cada decisión que tomas hoy define las oportunidades que tus hijos tendrán mañana.\n\nElegir Colegio Skinner es darles un entorno seguro, cercano y altamente preparado desde Maternal hasta Preparatoria UNAM, donde cada talento se descubre y cada etapa se cuida con excelencia.\n\n📩 Escríbenos hoy mismo por DM y ven a conocer el lugar donde tus hijos van a florecer.\n\n#ColegioSkinner #LoMejorParaTusHijos #InscripcionesAbiertas #ComunidadSkinner #EducaciónCDMX",
-                reelCover: "LA MEJOR DECISIÓN PARA TUS HIJOS",
-                reelSub: "Maternal a Prepa UNAM • Inscripciones abiertas",
-                reelShoot: {
-                  location: "Recepción / recorrido guiado por aulas luminosas de primaria y áreas deportivas.",
-                  characters: "Papá y mamá reales o actores recorriendo el colegio junto a su hijo/a y una coordinadora académica.",
-                  shotStyle: "Toma seguimiento estilo documental cercano (over-the-shoulder) mostrando la reacción genuina de los padres al ver las clases.",
-                  script: "0-4s (Gancho): Papás mirando por la ventana de un aula mientras su hijo levanta la mano entusiasmado.\n4-11s (Desarrollo): Recorrido ágil por salón trilingüe, laboratorio y áreas seguras.\n11-15s (Cierre): Familia sonriendo en el patio. Texto: 'Dale a tus hijos el mejor comienzo • Agenda tu visita'."
-                },
-                post: {
-                  img: "Papá y mamá sonriendo orgullosos junto a su hijo con uniforme del Colegio Skinner en un patio soleado.",
-                  text: "CUANDO ELIGES LO MEJOR PARA ELLOS, SE NOTA • INSCRIPCIONES ABIERTAS"
-                },
-                c2: [
-                  { img: "Niño concentrado y feliz descubriendo un proyecto creativo acompañado de su maestra.", text: "CUIDAMOS CADA ETAPA DE SU CRECIMIENTO" },
-                  { img: "Familia completa recorriendo las instalaciones del Colegio Skinner.", text: "VEN A CONOCER SU PRÓXIMO COLEGIO • AGENDA TU VISITA" }
-                ],
-                c4: [
-                  { img: "Madre despedida de su hijo en la entrada segura del colegio.", text: "LA TRANQUILIDAD DE SABER QUE ESTÁN EN BUENAS MANOS" },
-                  { img: "Docente brindando atención personalizada en salón luminoso.", text: "ACOMPAÑAMIENTO CERCANO DESDE MATERNAL" },
-                  { img: "Alumnos trabajando con tecnología y libros en equipo.", text: "HERRAMIENTAS REALES PARA SU FUTURO" },
-                  { img: "Escudo Colegio Skinner con llamado claro a agendar recorrido.", text: "INSCRIPCIONES ABIERTAS • ENVÍA DM HOY" }
-                ]
-              }
-            ],
-            aspiracional: [
-              {
-                copy: "👑🎓 No todas las escuelas forman líderes; en Colegio Skinner preparamos a quienes marcan la diferencia.\n\nCon 40 años de prestigio en CDMX, educación trilingüe, tecnología de vanguardia y Preparatoria incorporada a la UNAM, aquí estudian los jóvenes que buscan llegar más lejos.\n\n📩 Asegura su lugar en la nueva generación Skinner. Envíanos un DM para agendar una visita privada.\n\n#ColegioSkinner #LíderesSkinner #InscripcionesAbiertas #PreparatoriaUNAM #ExcelenciaCDMX",
-                reelCover: "DONDE ESTUDIAN LOS LÍDERES DEL MAÑANA",
-                reelSub: "Prestigio y excelencia • Inscripciones 2026–2027",
-                reelShoot: {
-                  location: "Auditorio escolar, pasillo institucional con escudo y aula de preparatoria.",
-                  characters: "3 estudiantes de preparatoria con porte seguro y uniforme impecable, hablando en podio o debatiendo en clase.",
-                  shotStyle: "Planos contrapicados elegantes, iluminación contrastada de estudio/aula y transiciones limpias con ritmo moderno.",
-                  script: "0-3s (Gancho): Contra-picado de estudiante de Prepa ajustándose el uniforme con determinación.\n3-10s (Desarrollo): Cortes rápidos de debate en clase, exposición en auditorio y uso de tecnología.\n10-15s (Cierre): Grupo frente al escudo institucional. Texto: 'Sé parte de la élite académica Skinner • Inscripciones abiertas'."
-                },
-                post: {
-                  img: "Retrato editorial de dos estudiantes de preparatoria con uniforme impecable y mirada segura frente al escudo del Colegio Skinner.",
-                  text: "EL LUGAR DE QUIENES APUNTAN ALTO • INSCRIPCIONES ABIERTAS"
-                },
-                c2: [
-                  { img: "Estudiante exponiendo con seguridad en el auditorio del Colegio Skinner.", text: "FORMAMOS A QUIENES LIDERAN EL MAÑANA" },
-                  { img: "Vista arquitectónica del campus con escudo institucional y leyenda de admisiones.", text: "ADMISIÓN ABIERTA • DE MATERNAL A PREPA UNAM" }
-                ],
-                c4: [
-                  { img: "Retrato editorial de alumno de excelencia con blazer escolar.", text: "UNA COMUNIDAD QUE IMPULSA TU MÁXIMO NIVEL" },
-                  { img: "Clase avanzada con pizarrón digital y certificaciones internacionales.", text: "PREPARACIÓN DE NIVEL UNIVERSITARIO" },
-                  { img: "Estudiantes representando al colegio con orgullo.", text: "40 AÑOS DE PRESTIGIO EDUCATIVO EN CDMX" },
-                  { img: "Sello dorado de inscripciones abiertas Colegio Skinner.", text: "SOLICITA TU CITA PRIVADA POR DM" }
-                ]
-              }
-            ],
-            mejor_futuro: [
-              {
-                copy: "🚀🌍 El mundo cambia a toda velocidad, y la educación de tus hijos debe ir un paso adelante.\n\nEn Colegio Skinner combinamos formación trilingüe, innovación tecnológica y Preparatoria UNAM para construir el puente directo hacia las mejores universidades y oportunidades globales.\n\n📩 Da hoy el paso que transformará su mañana. Escríbenos por DM y agenda tu visita.\n\n#ColegioSkinner #FuturoConSkinner #InscripcionesAbiertas #InnovaciónEducativa #PrepaUNAM",
-                reelCover: "CONSTRUYE HOY SU FUTURO DE MAÑANA",
-                reelSub: "Tecnología + Trilingüe + Prepa UNAM",
-                reelShoot: {
-                  location: "Laboratorio de cómputo/ciencias y salón con pantalla interactiva.",
-                  characters: "Alumnos de secundaria y preparatoria interactuando con pantallas táctiles, laptops y experimentos.",
-                  shotStyle: "Movimientos dinámicos tipo orbital y acercamientos macro a pantallas, manos trabajando y miradas concentradas.",
-                  script: "0-4s (Gancho): Mano de alumno tocando pantalla interactiva que despliega el futuro académico.\n4-10s (Desarrollo): Alumnos programando, practicando inglés/francés y resolviendo retos en laboratorio.\n10-15s (Cierre): Alumno mirando al horizonte del campus. Texto: 'Prepara su futuro hoy • Inscripciones abiertas'."
-                },
-                post: {
-                  img: "Joven estudiante con mochila y mirada hacia el frente, acompañado en segundo plano por su versión de niño en preescolar Skinner.",
-                  text: "DE SUS PRIMEROS PASOS A SU VISIÓN UNIVERSITARIA • INSCRIPCIONES ABIERTAS"
-                },
-                c2: [
-                  { img: "Niño construyendo con bloques y tablet educativa en preescolar.", text: "HOY DESPIERTAN SU CURIOSIDAD" },
-                  { img: "Joven graduado con birrete y diploma listo para la universidad.", text: "MAÑANA CONQUISTAN EL MUNDO • INSCRIPCIONES ABIERTAS" }
-                ],
-                c4: [
-                  { img: "Reloj o calendario moderno junto a útiles escolares Skinner.", text: "EL MEJOR MOMENTO PARA INVERTIR EN SU MAÑANA ES HOY" },
-                  { img: "Alumnos usando tecnología en aula interactiva.", text: "HERRAMIENTAS DEL SIGLO XXI EN CADA CLASE" },
-                  { img: "Certificaciones internacionales de idiomas en mano.", text: "VENTAJA COMPETITIVA EN UN MUNDO GLOBAL" },
-                  { img: "Campus Colegio Skinner con llamado a inscripción.", text: "AGENDA TU VISITA POR DM • CICLO 2026–2027" }
-                ]
-              }
-            ],
-            valores: [
-              {
-                copy: "🤝💙 Educar la mente sin educar el corazón es dejar la tarea a la mitad.\n\nEn Colegio Skinner formamos personas íntegras, empáticas y solidarias, acompañando cada etapa desde Maternal hasta Preparatoria con valores sólidos que se viven todos los días dentro y fuera del aula.\n\n📩 Conoce una comunidad donde los principios importan tanto como las calificaciones. Agenda tu visita por DM.\n\n#ColegioSkinner #EducaciónConValores #InscripcionesAbiertas #ComunidadSkinner #FormaciónIntegral",
-                reelCover: "MENTES BRILLANTES, CORAZONES ÍNTEGROS",
-                reelSub: "Educación con valores • Inscripciones abiertas",
-                reelShoot: {
-                  location: "Patio de convivencia y salón de clases en dinámica grupal.",
-                  characters: "Alumnos ayudando a un compañero con sus libros, trabajando en equipo y saludando con respeto a su docente.",
-                  shotStyle: "Planos medios cálidos, luz suave y ritmo pausado pero luminoso que resalte gestos de compañerismo.",
-                  script: "0-4s (Gancho): Gesto espontáneo de compañerismo: alumno ayuda a otro a recoger sus cuadernos y sonríen.\n4-10s (Desarrollo): Trabajo colaborativo en mesa redonda, respeto y alegría en el aula.\n10-15s (Cierre): Grupo unido con manos al centro. Texto: 'Valores que duran toda la vida • Inscripciones abiertas'."
-                },
-                post: {
-                  img: "Alumnos de diferentes edades colaborando juntos en un proyecto solidario en el patio del Colegio Skinner.",
-                  text: "FORMAMOS GRANDES ESTUDIANTES Y MEJORES PERSONAS • INSCRIPCIONES ABIERTAS"
-                },
-                c2: [
-                  { img: "Niños compartiendo materiales y sonriendo en mesa de trabajo.", text: "EMPATÍA, RESPETO Y COMPAÑERISMO DIARIO" },
-                  { img: "Estudiantes de preparatoria liderando una iniciativa comunitaria.", text: "VALORES QUE GUIARÁN TODA SU VIDA • INSCRÍBETE" }
-                ],
-                c4: [
-                  { img: "Manos unidas de alumnos alrededor del escudo Skinner.", text: "UNA COMUNIDAD BASADA EN EL RESPETO" },
-                  { img: "Docente escuchando con atención a un estudiante.", text: "ACOMPAÑAMIENTO HUMANO EN CADA ETAPA" },
-                  { img: "Actividad cultural y trabajo en equipo en el patio.", text: "APRENDEMOS A CONVIVIR Y SUMAR" },
-                  { img: "Invitación a conocer el modelo integral Skinner.", text: "INSCRIPCIONES ABIERTAS • AGENDA TU CITA" }
-                ]
-              }
-            ],
-            disciplina: [
-              {
-                copy: "🧭📚 El talento abre puertas, pero la disciplina y los buenos hábitos son los que construyen el éxito.\n\nEn Colegio Skinner brindamos una estructura académica clara, constancia y acompañamiento diario desde los primeros años hasta Preparatoria UNAM, para que tus hijos desarrollen seguridad y autonomía.\n\n📩 Conoce nuestro método educativo. Envíanos un DM y agenda tu recorrido.\n\n#ColegioSkinner #DisciplinaYExcelencia #InscripcionesAbiertas #PreparatoriaUNAM #HábitosDeÉxito",
-                reelCover: "ESTRUCTURA Y CONSTANCIA QUE TRANSFORMAN",
-                reelSub: "Preparación • Disciplina • Excelencia",
-                reelShoot: {
-                  location: "Salón de clases ordenado, biblioteca escolar y cancha de básquetbol.",
-                  characters: "Alumnos tomando apuntes organizados, docente guiando ejercicio en pizarrón y entrenamiento deportivo disciplinado.",
-                  shotStyle: "Cortes rítmicos sincronizados (beat-sync) con planos detalle de cuadernos, reloj, pases de básquet y concentración.",
-                  script: "0-3s (Gancho): Corte rápido: cuaderno abriéndose, lápiz escribiendo y balón botando en sincronía.\n3-10s (Desarrollo): Alumnos enfocados en clase, biblioteca en silencio productivo y práctica deportiva.\n10-15s (Cierre): Alumno sonriendo satisfecho tras lograr su meta. Texto: 'Preparación, disciplina y excelencia • Inscripciones abiertas'."
-                },
-                post: {
-                  img: "Estudiante de preparatoria concentrado en la biblioteca del Colegio Skinner con apuntes impecables y uniforme completo.",
-                  text: "PREPARACIÓN • DISCIPLINA • EXCELENCIA | INSCRIPCIONES ABIERTAS"
-                },
-                c2: [
-                  { img: "Alumnos en clase organizada participando activamente.", text: "HÁBITOS Y ESTRUCTURA DESDE LOS PRIMEROS AÑOS" },
-                  { img: "Estudiantes celebrando sus resultados académicos con orgullo.", text: "LA CONSTANCIA SE CONVIERTE EN LOGROS • INSCRÍBETE" }
-                ],
-                c4: [
-                  { img: "Escritorio escolar ordenado con libros y escudo CS.", text: "EL PODER DE UNA BUENA ESTRUCTURA ACADÉMICA" },
-                  { img: "Docente guiando paso a paso en pizarrón.", text: "ACOMPAÑAMIENTO CONSTANTE EN CADA MATERIA" },
-                  { img: "Práctica deportiva organizada en la cancha del colegio.", text: "DISCIPLINA EN EL AULA Y EN EL DEPORTE" },
-                  { img: "Llamado a inscripciones ciclo 2026–2027.", text: "AGENDA TU VISITA POR DM • COLEGIO SKINNER" }
-                ]
-              }
-            ],
-            alumnos_excelencia: [
-              {
-                copy: "🏆✨ Cada logro de nuestros alumnos es la prueba de lo que sucede cuando el talento encuentra el lugar correcto.\n\nDesde certificaciones internacionales de Cambridge hasta pases sobresalientes hacia la universidad, nuestros alumnos de excelencia demuestran todos los días el orgullo de pertenecer a Colegio Skinner.\n\n📩 ¿Quieres que el próximo caso de éxito sea tu hijo? Escríbenos por DM y agenda tu visita.\n\n#ColegioSkinner #AlumnosDeExcelencia #OrgulloSkinner #InscripcionesAbiertas #CertificacionesCambridge",
-                reelCover: "ORGULLO QUE SE DEMUESTRA CON LOGROS",
-                reelSub: "Alumnos de excelencia • Inscripciones abiertas",
-                reelShoot: {
-                  location: "Auditorio / ceremonia de reconocimientos y salón de clases.",
-                  characters: "Alumnos sosteniendo diplomas/certificaciones Cambridge, medallas deportivas o proyectos destacados.",
-                  shotStyle: "Planos heroicos en cámara lenta leve (60fps) con sonrisas de orgullo y aplausos de compañeros.",
-                  script: "0-4s (Gancho): Primer plano de alumno recibiendo su certificado oficial y sonriendo a cámara.\n4-10s (Desarrollo): Montaje de logros en idiomas, ciencias y deportes dentro del campus.\n10-15s (Cierre): Grupo de alumnos mostrando sus diplomas. Texto: 'El próximo logro puede ser de tu hijo • Inscripciones abiertas'."
-                },
-                post: {
-                  img: "Alumnos del Colegio Skinner sosteniendo con orgullo sus certificados oficiales y reconocimientos académicos.",
-                  text: "DONDE EL ESFUERZO SE CONVIERTE EN EXCELENCIA • INSCRIPCIONES ABIERTAS"
-                },
-                c2: [
-                  { img: "Estudiantes recibiendo diplomas en ceremonia oficial del colegio.", text: "RESULTADOS REALES QUE HABLAN POR SÍ MISMOS" },
-                  { img: "Nuevo ingreso siendo recibido con aplausos por la comunidad Skinner.", text: "EL PRÓXIMO LOGRO PUEDE SER EL DE TU HIJO • INSCRÍBETE" }
-                ],
-                c4: [
-                  { img: "Certificados Cambridge e International House en manos de alumnos.", text: "CERTIFICACIONES INTERNACIONALES DE IDIOMAS" },
-                  { img: "Estudiantes presentando proyecto académico sobresaliente.", text: "ALTO RENDIMIENTO DESDE PREESCOLAR A PREPA" },
-                  { img: "Aplausos de docentes y familias en ceremonia escolar.", text: "CELEBRAMOS CADA META ALCANZADA" },
-                  { img: "Inscripciones abiertas Colegio Skinner.", text: "FORMA PARTE DE ESTA GENERACIÓN • ENVÍA DM" }
-                ]
-              }
-            ]
-          }
+          focusNote: 'Todos los niveles (mayor peso en preescolar y etapas formativas; menor volumen en prepa)',
+          ideas: [
+            'abrimos puertas para que tus hijos puedan crecer y construir su futuro en el Colegio Skinner, respaldados por una comunidad que los acompaña desde maternal hasta preparatoria.',
+            'contamos con profesores que impulsan a nuestros estudiantes a llegar más lejos, brindando herramientas que puedan aplicar dentro y fuera del salón de clases.',
+            'sabemos que elegir una escuela también es elegir el futuro de tus hijos; por ello ofrecemos formación desde preescolar hasta preparatoria, ¡con incorporación a la UNAM!',
+            'acompañamos cada etapa escolar con excelencia académica y una educación trilingüe que abre puertas a nuevas oportunidades.'
+          ],
+          ctaPool: [
+            '¡No dejes pasar la oportunidad de formar parte de nuestra comunidad! Escríbenos por DM.',
+            'Asegura tu lugar en nuestra comunidad Skinner. Envíanos un DM y agenda tu visita.',
+            'Ven a conocer el Colegio Skinner y sé parte de nuestra comunidad. Escríbenos por DM.',
+            '¡Construimos juntos un futuro lleno de posibilidades! Envíanos un DM para más información.'
+          ],
+          hashtags: '#ColegioSkinner #InscripcionesAbiertas #ComunidadSkinner #FamiliaSkinner #FuturoConPosibilidades',
+          coverBase: 'INSCRIPCIONES ABIERTAS EN COLEGIO SKINNER',
+          subBase: 'Crecer y construir su futuro en comunidad',
+          locationPool: [
+            'Patio central techado con velaria y aulas luminosas de preescolar y primaria (interior).',
+            'Pasillo de aulas y áreas de convivencia donde participan alumnos de distintos grados.',
+            'Salón de clases interior con dinámica tranquila y cercanía entre maestra y grupo.'
+          ],
+          characterPool: [
+            'Alumnos con uniforme oficial, maestra guía y botarga Leoncio apareciendo en escena para dar la bienvenida.',
+            'Niños y niñas de preescolar y primaria interactuando con calidez junto a Leoncio en pantalla.',
+            'Docentes recibiendo con una sonrisa serena a los alumnos mientras Leoncio saluda a cámara.'
+          ],
+          shotPool: [
+            'Planos medios cálidos con luz natural, cámara suave y ritmo pausado que transmite cercanía.',
+            'Recorrido tranquilo en gimbal por aulas y patio, destacando miradas amables y trato humano.',
+            'Transiciones limpias sin cortes bruscos ni efectos de moda, priorizando claridad y calidez.'
+          ],
+          imgPool: [
+            'Fotografía cálida y luminosa en el patio de Colegio Skinner con alumnos de uniforme oficial y la botarga Leoncio saludando con cercanía.',
+            'Escena cotidiana de una maestra acompañando con atención a un grupo de alumnos en un aula ordenada y luminosa.',
+            'Composición editorial clásica con el escudo de Colegio Skinner, alumnos sonriendo con serenidad y Leoncio a un costado.'
+          ],
+          slideTexts: [
+            'ASEGURA TU LUGAR EN COMUNIDAD SKINNER',
+            'PROFESORES QUE IMPULSAN A LLEGAR MÁS LEJOS',
+            'CRECER Y CONSTRUIR SU FUTURO EN SKINNER',
+            'AGENDA TU VISITA POR DM'
+          ]
         },
 
         idiomas: {
           label: 'Idiomas',
-          angles: {
-            academico: [
-              {
-                copy: "🗣️🏆 El esfuerzo, la dedicación y la preparación en idiomas abren puertas en todo el mundo.\n\nEn Colegio Skinner garantizamos el dominio fluido del inglés y francés respaldado por certificaciones oficiales de validez internacional junto a Cambridge e International House.\n\n📩 Conoce nuestro programa de idiomas. Envíanos un DM y agenda una cita.\n\n#ColegioSkinner #CambridgeEnglish #CertificacionesCambridge #IdiomasSkinner #EducaciónDeCalidad",
-                reelCover: "INGLÉS Y FRANCÉS CON CERTIFICACIÓN CAMBRIDGE",
-                reelSub: "Validez internacional real • Colegio Skinner",
-                reelShoot: {
-                  location: "Salón de idiomas (interior) y ceremonia/entrega de diplomas Cambridge en auditorio.",
-                  characters: "3 alumnos de primaria y preparatoria hablando inglés y francés con fluidez + docente certificadora.",
-                  shotStyle: "Cortes dinámicos en plano medio con subtítulos bilingües grandes en pantalla para retener atención.",
-                  script: "0-3s (Gancho en inglés): Alumna dice a cámara: 'Ready to speak English and French for real?'\n3-9s (Cambio a francés): Compañero continúa: 'Avec des certifications internationales Cambridge!'\n9-15s (Cierre en español): Muestran sus diplomas oficiales. Texto: 'Idiomas que abren el mundo • Agenda tu visita por DM'."
-                },
-                post: {
-                  img: "Alumnos sonrientes mostrando sus certificados oficiales de Cambridge junto a autoridades académicas en Colegio Skinner.",
-                  text: "INGLÉS Y FRANCÉS CERTIFICADOS POR CAMBRIDGE • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Alumno exponiendo en inglés frente a pizarrón interactivo.", text: "DOMINIO REAL DEL INGLÉS Y FRANCÉS EN CLASE" },
-                  { img: "Diploma de certificación Cambridge con sello internacional.", text: "RESPALDO OFICIAL DE VALIDEZ INTERNACIONAL • AGENDA TU CITA" }
-                ],
-                c4: [
-                  { img: "Niños aprendiendo vocabulario en inglés mediante juegos.", text: "DESDE SUS PRIMEROS PASOS HABLAN SIN MIEDO" },
-                  { img: "Clase dinámica de francés en secundaria.", text: "FRANCÉS INTEGRADO EN SU FORMACIÓN DIARIA" },
-                  { img: "Entrega de certificaciones Cambridge e International House.", text: "CERTIFICACIONES OFICIALES INTERNACIONALES" },
-                  { img: "Escudo Colegio Skinner con llamado a agendar visita.", text: "PREPARA SU FUTURO GLOBAL • ENVÍA UN DM" }
-                ]
-              }
-            ],
-            emocional: [
-              {
-                copy: "🥐🌎 ¡Aprender idiomas también puede tener un delicioso sabor y vivirse con alegría!\n\nDesde nuestra tradicional English and French Food Fair hasta conversaciones cotidianas en el salón, en Colegio Skinner los alumnos pierden el miedo a hablar inglés y francés mientras disfrutan cada experiencia.\n\n💙 ¡Ven a vivir el aprendizaje en Skinner! Envíanos un DM y agenda tu visita.\n\n#ColegioSkinner #EnglishAndFrench #ComunidadSkinner #AprenderIdiomas #VidaEscolar",
-                reelCover: "¡ASÍ SE VIVEN LOS IDIOMAS EN SKINNER!",
-                reelSub: "English & French Food Fair • Comunidad Skinner",
-                reelShoot: {
-                  location: "Patio techado ambientado con stands culturales y banderas de países francófonos y angloparlantes.",
-                  characters: "Alumnos de varios grados presentando platillos, docente sonriendo y Leoncio probando un croissant.",
-                  shotStyle: "Cámara en movimiento ágil entre stands, primeros planos de sonrisas y reacciones divertidas.",
-                  script: "0-3s (Gancho): Alumno ofrece un platillo a cámara en inglés y francés: 'Welcome! Bienvenue a nuestra feria!'\n3-10s (Desarrollo): Clips rápidos de alumnos explicando cultura y gastronomía en ambos idiomas.\n10-15s (Cierre): Leoncio celebrando con los alumnos. Texto: 'Aquí los idiomas se viven • Conoce Colegio Skinner'."
-                },
-                post: {
-                  img: "Alumnos felices presentando platillos típicos en la English and French Food Fair con banderas y sonrisas.",
-                  text: "DONDE EL INGLÉS Y EL FRANCÉS SE VIVEN CON ALEGRÍA • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Estudiantes preparando una presentación cultural en inglés y francés.", text: "APRENDER IDIOMAS SALIENDO DE LA RUTINA" },
-                  { img: "Grupo de amigos celebrando el éxito de su feria internacional.", text: "CONFIANZA PARA COMUNICARSE CON EL MUNDO • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Pequeños cantando y participando en clase de inglés.", text: "PIERDEN EL MIEDO DESDE EL PRIMER DÍA" },
-                  { img: "Feria gastronómica English & French en el patio.", text: "CULTURA, IDIOMAS Y TRABAJO EN EQUIPO" },
-                  { img: "Jóvenes conversando con fluidez en francés.", text: "CONEXIÓN REAL CON OTRAS CULTURAS" },
-                  { img: "Invitación abierta a familias Skinner.", text: "AGENDA TU RECORRIDO POR DM" }
-                ]
-              }
-            ],
-            mejores_hijos: [
-              {
-                copy: "👨‍👩‍👧‍👦🌍 Darle a tus hijos el dominio del inglés y el francés desde pequeños es regalarles confianza para toda la vida.\n\nEn Colegio Skinner los acompañamos paso a paso para que aprendan de forma natural, divertida y con certificaciones internacionales que respaldan todo su esfuerzo.\n\n📩 Conoce cómo impulsamos su potencial en idiomas. Escríbenos por DM.\n\n#ColegioSkinner #LoMejorParaTusHijos #IdiomasSkinner #CertificacionesCambridge #EducaciónCDMX",
-                reelCover: "REGÁLALES DOS IDIOMAS PARA TODA LA VIDA",
-                reelSub: "Inglés y Francés desde pequeños • Skinner",
-                reelShoot: {
-                  location: "Aula de preescolar/primaria y salón de secundaria.",
-                  characters: "Niño pequeño pronunciando con alegría junto a su maestra + alumna mayor leyendo en francés.",
-                  shotStyle: "Planos cercanos tiernos y luminosos, transiciones suaves que muestran la evolución lingüística.",
-                  script: "0-4s (Gancho): Niño de primaria saludando con seguridad en inglés y francés.\n4-10s (Desarrollo): Maestra guiando pronunciación con juegos y alumnos mayores conversando.\n10-15s (Cierre): Papás sonriendo en recorrido. Texto: 'Regálales confianza global • Agenda tu cita por DM'."
-                },
-                post: {
-                  img: "Niño de primaria levantando la mano entusiasmado en su clase bilingüe junto a su maestra.",
-                  text: "EL MEJOR REGALO PARA SU FUTURO: HABLAR EL MUNDO • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Niños jugando y aprendiendo inglés de forma natural.", text: "APRENDEN SIN PRESIÓN Y CON ENTUSIASMO" },
-                  { img: "Joven recibiendo su certificación internacional Cambridge.", text: "RESULTADOS QUE LOS ACOMPAÑAN SIEMPRE • AGENDA TU CITA" }
-                ],
-                c4: [
-                  { img: "Clase interactiva con canciones y tarjetas en inglés.", text: "UN INICIO NATURAL EN PREESCOLAR" },
-                  { img: "Práctica conversacional en grupos reducidos.", text: "ATENCIÓN CERCANA PARA QUE HABLEN CON FLUIDEZ" },
-                  { img: "Certificaciones Cambridge e International House.", text: "RESPALDO OFICIAL PARA SU CURRÍCULUM" },
-                  { img: "Escudo Colegio Skinner.", text: "VEN A CONOCERNOS • ENVÍA UN DM" }
-                ]
-              }
-            ],
-            aspiracional: [
-              {
-                copy: "👑🌐 En un mundo globalizado, hablar un solo idioma ya no basta para quienes aspiran a liderar.\n\nEn Colegio Skinner preparamos a nuestros alumnos con dominio avanzado de inglés y francés y certificaciones Cambridge, colocándolos en un nivel competitivo internacional desde la preparatoria.\n\n📩 Asegura su lugar en una escuela a la altura de sus metas. Envíanos un DM.\n\n#ColegioSkinner #LíderesGlobales #CambridgeEnglish #PreparatoriaSkinner #Excelencia",
-                reelCover: "IDIOMAS PARA QUIENES ASPIRAN A LIDERAR",
-                reelSub: "Inglés + Francés + Cambridge • Skinner",
-                reelShoot: {
-                  location: "Auditorio y salón de preparatoria con pizarra digital.",
-                  characters: "Estudiantes de preparatoria debatiendo o presentando un proyecto en inglés y francés con porte ejecutivo.",
-                  shotStyle: "Planos medios elegantes, movimiento orbital lento alrededor del expositor y tipografía editorial limpia.",
-                  script: "0-3s (Gancho): Alumno de prepa presentando frente al grupo en inglés fluido.\n3-10s (Desarrollo): Cambio fluido a francés y muestra de certificaciones internacionales.\n10-15s (Cierre): Retrato grupal seguro. Texto: 'Prepara su perfil internacional • Colegio Skinner'."
-                },
-                post: {
-                  img: "Estudiante de preparatoria Skinner exponiendo con seguridad frente a una pantalla con gráficos en inglés y francés.",
-                  text: "PERFIL INTERNACIONAL DESDE LA PREPARATORIA • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Alumno debatiendo en inglés con postura segura.", text: "COMUNICACIÓN DE ALTO NIVEL EN INGLÉS Y FRANCÉS" },
-                  { img: "Certificado Cambridge con sello oficial.", text: "VENTAJA COMPETITIVA REAL • INSCRIPCIONES ABIERTAS" }
-                ],
-                c4: [
-                  { img: "Estudiante leyendo literatura en inglés y francés.", text: "DOMINIO ACADÉMICO, NO SOLO BÁSICO" },
-                  { img: "Exposición oral en aula moderna.", text: "SEGURIDAD PARA HABLAR EN CUALQUIER ESCENARIO" },
-                  { img: "Alianza con Cambridge e International House.", text: "ESTÁNDARES INTERNACIONALES COMPROBADOS" },
-                  { img: "Inscripciones abiertas Colegio Skinner.", text: "AGENDA UNA VISITA PRIVADA POR DM" }
-                ]
-              }
-            ],
-            mejor_futuro: [
-              {
-                copy: "🚀🗣️ Cada idioma nuevo que tus hijos dominan multiplica sus oportunidades universitarias y profesionales.\n\nEn Colegio Skinner impulsamos el aprendizaje real del inglés y francés desde los primeros años, conectándolos con certificaciones oficiales que abrirán puertas en México y el extranjero.\n\n📩 Invierte hoy en su pasaporte al mundo. Escríbenos por DM y agenda tu visita.\n\n#ColegioSkinner #FuturoGlobal #IdiomasSkinner #CambridgeEnglish #InscripcionesAbiertas",
-                reelCover: "SU PASAPORTE A LAS MEJORES UNIVERSIDADES",
-                reelSub: "Inglés y Francés certificados • Skinner",
-                reelShoot: {
-                  location: "Biblioteca y pasillo principal con mapa mundi o señalética internacional.",
-                  characters: "Alumnos de secundaria y preparatoria con libros en inglés/francés y pasaporte simbólico o diploma.",
-                  shotStyle: "Transiciones dinámicas tipo snap-zoom y planos secuencia hacia el exterior luminoso del campus.",
-                  script: "0-4s (Gancho): Alumno cierra libro en inglés, abre cuaderno en francés y mira a cámara.\n4-10s (Desarrollo): Escenas de conversación real en clase y entrega de diplomas Cambridge.\n10-15s (Cierre): Alumnos caminando juntos hacia el patio. Texto: 'Abre las puertas de su futuro • Agenda tu visita'."
-                },
-                post: {
-                  img: "Jóvenes estudiantes sonriendo con sus libros en inglés y francés y certificados Cambridge en mano.",
-                  text: "EL IDIOMA DE LAS OPORTUNIDADES SE APRENDE EN SKINNER"
-                },
-                c2: [
-                  { img: "Alumnos practicando conversación en aula moderna.", text: "INGLÉS Y FRANCÉS PARA UN MUNDO SIN FRONTERAS" },
-                  { img: "Graduado con birrete y certificado internacional.", text: "LISTOS PARA UNIVERSIDADES GLOBALES • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Globo terráqueo y libros de idiomas en biblioteca.", text: "EL FUTURO SE HABLA EN VARIOS IDIOMAS" },
-                  { img: "Práctica auditiva y oral con tecnología.", text: "MÉTODO INTERACTIVO Y COMUNICATIVO" },
-                  { img: "Certificaciones Cambridge oficiales.", text: "TÍTULOS QUE RESPALDAN SU TRAYECTORIA" },
-                  { img: "Colegio Skinner CDMX.", text: "INSCRIPCIONES ABIERTAS • ENVÍA UN DM" }
-                ]
-              }
-            ],
-            valores: [
-              {
-                copy: "🌎🤝 Aprender idiomas también es aprender a escuchar, respetar y conectar con personas de todo el mundo.\n\nEn Colegio Skinner enseñamos inglés y francés fomentando la empatía, el trabajo en equipo y la apertura cultural desde preescolar hasta preparatoria.\n\n📩 Conoce una formación humana y global. Agenda tu cita por DM.\n\n#ColegioSkinner #ValoresYCultura #IdiomasSkinner #ComunidadSkinner #EducaciónIntegral",
-                reelCover: "IDIOMAS QUE UNEN CULTURAS Y PERSONAS",
-                reelSub: "Empatía y comunicación global • Skinner",
-                reelShoot: {
-                  location: "Salón de clases en mesa colaborativa y patio cultural.",
-                  characters: "Alumnos de distintas edades ayudándose a practicar pronunciación y compartiendo proyectos culturales.",
-                  shotStyle: "Planos medios cercanos y cálidos con enfoque en la colaboración entre compañeros.",
-                  script: "0-4s (Gancho): Dos compañeros practicando diálogo en francés y chocando los cinco al lograrlo.\n4-10s (Desarrollo): Proyecto cultural en equipo con mapas y tradiciones.\n10-15s (Cierre): Sonrisa grupal en salón. Texto: 'Comunicar es conectar • Conoce Colegio Skinner'."
-                },
-                post: {
-                  img: "Estudiantes colaborando con entusiasmo en un mural cultural en español, inglés y francés.",
-                  text: "APRENDEMOS IDIOMAS PARA CONECTAR CON EL MUNDO • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Compañeros ayudándose mutuamente en clase de idiomas.", text: "APRENDIZAJE COLABORATIVO Y SIN PREJUICIOS" },
-                  { img: "Feria cultural con familias y alumnos.", text: "RESPETO Y APERTURA DESDE LA ESCUELA • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Alumnos dialogando en círculo en clase.", text: "ESCUCHAR Y EXPRESARSE CON RESPETO" },
-                  { img: "Muestra cultural internacional en el patio.", text: "CONOCEMOS OTRAS CULTURAS CON CURIOSIDAD" },
-                  { img: "Certificaciones internacionales.", text: "FORMACIÓN SÓLIDA Y HUMANA" },
-                  { img: "Invitación a conocer Colegio Skinner.", text: "AGENDA TU VISITA POR DM" }
-                ]
-              }
-            ],
-            disciplina: [
-              {
-                copy: "🎯📖 Dominar dos idiomas extranjeros no es cuestión de suerte: es resultado de constancia, práctica diaria y un método probado.\n\nEn Colegio Skinner trabajamos el inglés y el francés con estructura progresiva desde los primeros años, logrando que nuestros alumnos alcancen certificaciones internacionales Cambridge con seguridad.\n\n📩 Conoce nuestro sistema de idiomas. Envíanos un DM.\n\n#ColegioSkinner #DisciplinaYLogros #CambridgeEnglish #IdiomasSkinner #ExcelenciaAcadémica",
-                reelCover: "CONSTANCIA QUE SE CONVIERTE EN FLUIDEZ",
-                reelSub: "Método progresivo • Inglés y Francés",
-                reelShoot: {
-                  location: "Aula de idiomas y sala de exámenes/certificación.",
-                  characters: "Alumnos tomando notas, practicando fonética con docente y recibiendo retroalimentación.",
-                  shotStyle: "Cortes precisos que muestran el progreso desde primaria hasta preparatoria.",
-                  script: "0-3s (Gancho): Docente marca ritmo de pronunciación y alumnos responden al unísono.\n3-10s (Desarrollo): Práctica constante en cuadernos, lectura en voz alta y conversación.\n10-15s (Cierre): Entrega de certificados Cambridge. Texto: 'Práctica diaria, resultados reales • Colegio Skinner'."
-                },
-                post: {
-                  img: "Alumnos de secundaria concentrados en examen de certificación de idiomas con actitud segura.",
-                  text: "PRÁCTICA DIARIA, CERTIFICACIÓN INTERNACIONAL • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Estudiante practicando lectura y escritura en inglés y francés.", text: "SEGUIMIENTO CONTINUO NIVEL POR NIVEL" },
-                  { img: "Certificado Cambridge en mano.", text: "METAS CLARAS Y RESULTADOS MEDIBLES • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Tabla de progreso de niveles de idioma en aula.", text: "UN CAMINO ESTRUCTURADO DESDE PREESCOLAR" },
-                  { img: "Docentes especializados guiando pronunciación y gramática.", text: "ACOMPAÑAMIENTO CONSTANTE EN CADA CLASE" },
-                  { img: "Evaluaciones oficiales Cambridge.", text: "PREPARACIÓN SERIA PARA CERTIFICARSE" },
-                  { img: "Colegio Skinner CDMX.", text: "AGENDA TU CITA POR DM" }
-                ]
-              }
-            ],
-            alumnos_excelencia: [
-              {
-                copy: "🏅🇬🇧🇫🇷 ¡Nuestros alumnos siguen poniendo en alto el nombre del Colegio Skinner!\n\nCelebramos con orgullo cada certificación internacional de Cambridge e International House obtenida por nuestros estudiantes, reflejo de su nivel sobresaliente en inglés y francés.\n\n📩 ¿Quieres este nivel de preparación para tus hijos? Escríbenos por DM y agenda tu visita.\n\n#ColegioSkinner #AlumnosDeExcelencia #CertificacionesCambridge #OrgulloSkinner #Idiomas",
-                reelCover: "CERTIFICADOS CAMBRIDGE QUE LLENAN DE ORGULLO",
-                reelSub: "Alumnos de excelencia en idiomas • Skinner",
-                reelShoot: {
-                  location: "Auditorio institucional con lona/escudo oficial y autoridades de Cambridge/International House.",
-                  characters: "Alumnos certificados con uniforme de gala/completo mostrando sus diplomas.",
-                  shotStyle: "Planos medios celebratorios en cámara lenta leve con aplausos y sonrisas.",
-                  script: "0-4s (Gancho): Alumna muestra a cámara su certificado Cambridge con una gran sonrisa.\n4-10s (Desarrollo): Entrega de diplomas en ceremonia y aplausos de toda la comunidad.\n10-15s (Cierre): Foto grupal de generaciones certificadas. Texto: 'Orgullo académico Skinner • Inscripciones abiertas'."
-                },
-                post: {
-                  img: "Grupo de estudiantes del Colegio Skinner sosteniendo en alto sus certificaciones Cambridge con gran orgullo.",
-                  text: "TALENTO QUE HABLA INGLÉS Y FRANCÉS CON EXCELENCIA • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Primer plano de alumno recibiendo su diploma Cambridge.", text: "CERTIFICACIONES OFICIALES DE VALIDEZ MUNDIAL" },
-                  { img: "Comunidad educativa aplaudiendo a los estudiantes.", text: "EL PRÓXIMO CERTIFICADO PUEDE SER DE TU HIJO • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Ceremonia oficial con Cambridge e International House.", text: "ALIANZAS QUE GARANTIZAN CALIDAD" },
-                  { img: "Estudiantes mostrando sus diplomas con sonrisas.", text: "ESFUERZO RECONOCIDO INTERNACIONALMENTE" },
-                  { img: "Dominio trilingüe en preparatoria.", text: "LISTOS PARA RETOS UNIVERSITARIOS GLOBALES" },
-                  { img: "Inscripciones abiertas Colegio Skinner.", text: "AGENDA TU RECORRIDO POR DM" }
-                ]
-              }
-            ]
-          }
+          focusNote: 'Inglés consolidado + pruebas y práctica de francés + Leoncio como recurso visual en pantalla',
+          ideas: [
+            'ser trilingüe crea oportunidades reales: consolidamos el inglés en el aula y avanzamos con prácticas y pruebas de francés.',
+            'la preparación es clave para enfrentar los retos del futuro, por eso cultivamos una formación trilingüe que fortalece la expresión y la confianza.',
+            'nuestros profesores impulsan a nuestros estudiantes a llegar más lejos mediante ejercicios constantes en inglés y pruebas progresivas de francés.',
+            'brindamos herramientas para que nuestros alumnos comprendan y desarrollen sus habilidades comunicativas dentro y fuera del salón de clases.'
+          ],
+          ctaPool: [
+            'Ven a conocer el Colegio Skinner y sé parte de nuestra comunidad. Envíanos un DM.',
+            '¡Construimos juntos un futuro lleno de posibilidades! Escríbenos por DM para conocer nuestro programa de idiomas.',
+            'Asegura tu lugar en nuestra comunidad Skinner. Solicita informes por DM.'
+          ],
+          hashtags: '#ColegioSkinner #IdiomasSkinner #SerTrilingüeCreaOportunidades #InglésYFrancés #FormaciónTrilingüe',
+          coverBase: 'SER TRILINGÜE CREA OPORTUNIDADES',
+          subBase: 'Inglés en el aula y pruebas de francés',
+          locationPool: [
+            'Salón de idiomas (interior) y patio con actividades de práctica oral guiadas por docentes.',
+            'Aula de primaria y preescolar con materiales de lectura, vocabulario y pruebas de francés.',
+            'Espacio de clase donde los alumnos realizan ejercicios de comprensión y expresión en idiomas.'
+          ],
+          characterPool: [
+            'Alumnos conversando en inglés y realizando pruebas de francés con su docente, con Leoncio en pantalla reforzando la escena.',
+            'Estudiantes leyendo y respondiendo ejercicios de idioma mientras Leoncio aparece en toma de apoyo.',
+            'Maestra guiando pronunciación en inglés y francés con un grupo atento y Leoncio saludando en el salón.'
+          ],
+          shotPool: [
+            'Planos medios claros y cercanos enfocados en la expresión oral y el acompañamiento del docente.',
+            'Cámara estática o movimiento suave en aula para destacar la escucha, el diálogo y la seguridad.',
+            'Cortes limpios y naturales mostrando el trabajo en inglés y francés sin artificios.'
+          ],
+          imgPool: [
+            'Fotografía en salón de clases de Colegio Skinner con alumnos practicando inglés y francés junto a su maestra y Leoncio en pantalla.',
+            'Estudiantes realizando una actividad y prueba de francés con cuadernos y apoyo cercano de su docente.',
+            'Escena luminosa de clase de idiomas en el aula con libros, materiales y el escudo del Colegio Skinner.'
+          ],
+          slideTexts: [
+            'SER TRILINGÜE CREA OPORTUNIDADES',
+            'INGLÉS DIARIO Y PRUEBAS DE FRANCÉS',
+            'HERRAMIENTAS DENTRO Y FUERA DEL SALÓN',
+            'CONOCE NUESTRO MODELO POR DM'
+          ]
         },
 
         trilingue: {
           label: 'Educación trilingüe',
-          angles: {
-            academico: [
-              {
-                copy: "🌍✨ Español, inglés y francés: 3 idiomas, 4 pilares y un solo objetivo: el máximo potencial de tu hijo.\n\nEn Colegio Skinner nuestra educación trilingüe se combina con liderazgo, tecnología y excelencia académica desde preescolar hasta preparatoria.\n\n📩 Conoce nuestro modelo educativo. Envíanos un DM y agenda una cita.\n\n#ColegioSkinner #EducaciónTrilingüe #FormandoLíderes #InnovaciónEducativa #EducaciónIntegral",
-                reelCover: "3 IDIOMAS • 4 PILARES • 1 GRAN COLEGIO",
-                reelSub: "Trilingüe • Liderazgo • Excelencia • Tecnología",
-                reelShoot: {
-                  location: "Patio de lockers, aula interactiva y laboratorio de cómputo.",
-                  characters: "3 alumnos señalando los pilares (Trilingüe, Liderazgo, Excelencia, Tecnología) y cambiando de idioma.",
-                  shotStyle: "Edición ágil estilo TikTok/Reels con textos flotantes sincronizados con los gestos de los alumnos.",
-                  script: "0-3s (Gancho): Alumno señala hacia arriba mientras aparecen palabras: 'TRILINGÜE + LIDERAZGO'.\n3-9s (Desarrollo): Tres alumnos dicen una frase cada uno en español, inglés y francés en distintos espacios del plantel.\n9-15s (Cierre): Todos juntos frente al escudo: 'Esto es el Colegio Skinner'. CTA: Agenda tu cita por DM."
-                },
-                post: {
-                  img: "Dos alumnos del Colegio Skinner señalando con entusiasmo las 4 palabras clave: TRILINGÜE, LIDERAZGO, EXCELENCIA y TECNOLOGÍA.",
-                  text: "TRILINGÜE • LIDERAZGO • EXCELENCIA • TECNOLOGÍA | ESTO ES COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Alumna participando en clase trilingüe con pizarrón digital.", text: "ESPAÑOL, INGLÉS Y FRANCÉS DESDE PREESCOLAR" },
-                  { img: "Infografía limpia con los 4 pilares del Colegio Skinner y escudo oficial.", text: "UN MODELO PENSADO PARA EL MUNDO GLOBAL • AGENDA TU CITA" }
-                ],
-                c4: [
-                  { img: "Retrato de alumna con globo terráqueo y libros.", text: "1. EDUCACIÓN TRILINGÜE: CONECTA CON EL MUNDO" },
-                  { img: "Estudiantes exponiendo un proyecto en auditorio.", text: "2. LIDERAZGO: CRECE CON CONFIANZA Y DECISIÓN" },
-                  { img: "Alumnos recibiendo reconocimiento académico.", text: "3. EXCELENCIA: SUPERA CADA NUEVO RETO" },
-                  { img: "Jóvenes trabajando en laboratorio tecnológico.", text: "4. TECNOLOGÍA: HERRAMIENTAS PARA HOY Y MAÑANA" }
-                ]
-              }
-            ],
-            emocional: [
-              {
-                copy: "💙🌎 Imagina a tus hijos cambiando de español a inglés y francés con una sonrisa natural, mientras crecen rodeados de amigos y maestros que los inspiran.\n\nEn Colegio Skinner la educación trilingüe forma parte de su día a día, creando seguridad, curiosidad y recuerdos inolvidables en cada etapa escolar.\n\n📩 Ven a conocer cómo aprenden. Envíanos un DM y agenda tu visita.\n\n#ColegioSkinner #EducaciónTrilingüe #ComunidadSkinner #OrgulloSkinner #VidaEscolar",
-                reelCover: "TRES IDIOMAS, UNA SOLA FAMILIA SKINNER",
-                reelSub: "Aprender trilingüe con alegría • CDMX",
-                reelShoot: {
-                  location: "Jardín/patio de preescolar y salón de primaria.",
-                  characters: "Niños pequeños cantando en 3 idiomas con su maestra y alumnos mayores saludando con naturalidad.",
-                  shotStyle: "Planos cercanos emotivos con música alegre de fondo y subtítulos en tres colores.",
-                  script: "0-4s (Gancho): Niños de preescolar saludan a cámara: '¡Hola! Hello! Bonjour!'\n4-10s (Desarrollo): Escenas cotidianas donde los tres idiomas fluyen en juegos y proyectos.\n10-15s (Cierre): Abrazos y risas en el patio. Texto: 'Así se vive ser trilingüe en Skinner • Agenda tu visita'."
-                },
-                post: {
-                  img: "Niños de preescolar y primaria sonriendo juntos con cartelitos de 'Hola / Hello / Bonjour' en el patio Skinner.",
-                  text: "HOLA • HELLO • BONJOUR | ASÍ CRECEN EN COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Niños jugando y cantando en tres idiomas con su maestra.", text: "TRES IDIOMAS QUE SE VIVEN CON ALEGRÍA" },
-                  { img: "Jóvenes de preparatoria conversando con seguridad.", text: "DESDE SUS PRIMEROS PASOS HASTA LA PREPA • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Pequeños levantando la mano en preescolar.", text: "UN AMBIENTE CÁLIDO DONDE TODO FLUYE" },
-                  { img: "Actividades culturales en inglés y francés.", text: "APRENDEN VIVIENDO CADA IDIOMA" },
-                  { img: "Compañeros trabajando juntos en biblioteca.", text: "AMISTADES Y APRENDIZAJES PARA SIEMPRE" },
-                  { img: "Escudo Colegio Skinner.", text: "VEN A CONOCERNOS • ENVÍA UN DM" }
-                ]
-              }
-            ],
-            mejores_hijos: [
-              {
-                copy: "👨‍👩‍👧‍👦🌍 Preparar a tus hijos para el mundo actual significa darles mucho más que un segundo idioma: significa darles una formación trilingüe completa.\n\nEn Colegio Skinner integramos español, inglés y francés desde sus primeros años hasta Preparatoria, brindándoles herramientas reales para destacar donde quieran.\n\n📩 Conoce nuestro modelo trilingüe. Escríbenos por DM y agenda tu recorrido.\n\n#ColegioSkinner #LoMejorParaTusHijos #EducaciónTrilingüe #InscripcionesAbiertas #CDMX",
-                reelCover: "DALES LA VENTAJA DE SER TRILINGÜES",
-                reelSub: "Español • Inglés • Francés desde pequeños",
-                reelShoot: {
-                  location: "Salón de primaria y recorrido con padres de familia.",
-                  characters: "Alumno mostrando su cuaderno y hablando en 3 idiomas frente a sus papás orgullosos.",
-                  shotStyle: "Toma cercana cálida enfocada en la expresión de orgullo de los padres y seguridad del niño.",
-                  script: "0-4s (Gancho): Niño explica su dibujo en español, inglés y francés mientras sus papás sonríen.\n4-10s (Desarrollo): Muestra de clases trilingües y acompañamiento docente.\n10-15s (Cierre): Familia caminando en el campus. Texto: 'Lo mejor para su futuro • Conoce Colegio Skinner'."
-                },
-                post: {
-                  img: "Alumno de primaria mostrando su proyecto escolar a sus papás sonrientes dentro del Colegio Skinner.",
-                  text: "TRES IDIOMAS PARA QUE TUS HIJOS NO TENGAN LÍMITES • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Niño explorando libros ilustrados en inglés y francés.", text: "ESTIMULACIÓN TEMPRANA EN TRES IDIOMAS" },
-                  { img: "Joven de preparatoria con certificaciones internacionales.", text: "UNA VENTAJA QUE CONSERVARÁN TODA LA VIDA • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Padres recorriendo aulas luminosas.", text: "LA EDUCACIÓN QUE SIEMPRE QUISISTE DARLES" },
-                  { img: "Clases dinámicas de inglés y francés.", text: "DOMINIO PROGRESIVO SIN ESTRÉS" },
-                  { img: "Certificaciones internacionales incluidas.", text: "RESULTADOS COMPROBADOS EN CADA ETAPA" },
-                  { img: "Colegio Skinner CDMX.", text: "AGENDA TU VISITA POR DM" }
-                ]
-              }
-            ],
-            aspiracional: [
-              {
-                copy: "👑🌍 Ser bilingüe ya es común; ser trilingüe con certificaciones internacionales es lo que distingue a los verdaderos líderes.\n\nEn Colegio Skinner formamos estudiantes capaces de expresarse, debatir y proyectarse en español, inglés y francés desde la escuela hasta la universidad.\n\n📩 Asegura su lugar en una comunidad académica de alto nivel. Envíanos un DM.\n\n#ColegioSkinner #EducaciónTrilingüe #LíderesDelMañana #ExcelenciaAcadémica #PrepaSkinner",
-                reelCover: "SER BILINGÜE YA NO BASTA: SÉ TRILINGÜE",
-                reelSub: "Formación trilingüe de alto nivel • Skinner",
-                reelShoot: {
-                  location: "Auditorio escolar y aula de preparatoria.",
-                  characters: "3 estudiantes de preparatoria con uniforme impecable dando un mensaje contundente en 3 idiomas.",
-                  shotStyle: "Planos medios editoriales con cortes limpios y tipografía de alto contraste.",
-                  script: "0-3s (Gancho): Estudiante mirando fijo a cámara: 'Hoy hablar dos idiomas es el estándar...'\n3-9s (Desarrollo): Segundo estudiante en inglés y tercero en francés: '...en Skinner dominamos tres.'\n9-15s (Cierre): Escudo institucional. Texto: 'Educación Trilingüe Skinner • Agenda tu cita por DM'."
-                },
-                post: {
-                  img: "Tres estudiantes de preparatoria con postura segura frente a bandera/escudo institucional con tipografía editorial.",
-                  text: "EL ESTÁNDAR DE LOS LÍDERES GLOBALES: EDUCACIÓN TRILINGÜE SKINNER"
-                },
-                c2: [
-                  { img: "Estudiante exponiendo en auditorio.", text: "DOMINIO DE ESPAÑOL, INGLÉS Y FRANCÉS" },
-                  { img: "Certificaciones internacionales Cambridge.", text: "PREPARACIÓN DE ÉLITE DESDE LA ESCUELA • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Retrato editorial de estudiante de preparatoria.", text: "DESTACA EN CUALQUIER UNIVERSIDAD DEL MUNDO" },
-                  { img: "Debate trilingüe en aula moderna.", text: "PENSAMIENTO CRÍTICO EN TRES IDIOMAS" },
-                  { img: "40 años de prestigio en CDMX.", text: "SOLIDEZ ACADÉMICA COMPROBADA" },
-                  { img: "Inscripciones abiertas Colegio Skinner.", text: "SOLICITA TU VISITA PRIVADA POR DM" }
-                ]
-              }
-            ],
-            mejor_futuro: [
-              {
-                copy: "🚀🌐 El futuro profesional pertenece a quienes saben comunicarse sin fronteras.\n\nNuestra educación trilingüe en Colegio Skinner prepara a tus hijos desde Maternal hasta Preparatoria para acceder a las mejores universidades y carreras internacionales.\n\n📩 Construye hoy su ventaja para el mañana. Escríbenos por DM y agenda una visita.\n\n#ColegioSkinner #EducaciónTrilingüe #FuturoGlobal #InnovaciónEducativa #InscripcionesAbiertas",
-                reelCover: "TRES IDIOMAS PARA CONQUISTAR EL FUTURO",
-                reelSub: "Español • Inglés • Francés • Colegio Skinner",
-                reelShoot: {
-                  location: "Laboratorio de tecnología y salón de preparatoria.",
-                  characters: "Alumnos investigando en laptops con contenido en inglés y francés.",
-                  shotStyle: "Movimientos dinámicos hacia adelante (push-in) con gráficos sutiles de conectividad global.",
-                  script: "0-4s (Gancho): Pantalla de laptop con proyecto internacional mientras alumno toma notas.\n4-10s (Desarrollo): Alumnos interactuando en inglés y francés en clase.\n10-15s (Cierre): Grupo mirando hacia el patio soleado. Texto: 'Prepara su futuro global • Colegio Skinner'."
-                },
-                post: {
-                  img: "Estudiante de preparatoria trabajando en laptop con mapas y textos en tres idiomas en un aula luminosa.",
-                  text: "TRES IDIOMAS, INFINITAS PUERTAS ABIERTAS • EDUCACIÓN TRILINGÜE SKINNER"
-                },
-                c2: [
-                  { img: "Niños en clase interactiva trilingüe.", text: "CIMIENTOS FUERTES DESDE LA INFANCIA" },
-                  { img: "Graduado listo para la universidad.", text: "PROYECCIÓN INTERNACIONAL REAL • INSCRÍBETE" }
-                ],
-                c4: [
-                  { img: "Tecnología e idiomas combinados en aula.", text: "EDUCACIÓN PENSADA PARA EL MUNDO QUE VIENE" },
-                  { img: "Práctica diaria de inglés y francés.", text: "FLUIDEZ REAL PARA CARRERAS GLOBALES" },
-                  { img: "Incorporación a la UNAM en preparatoria.", text: "EXCELENCIA NACIONAL + VISIÓN INTERNACIONAL" },
-                  { img: "Invitación a conocer Colegio Skinner.", text: "AGENDA TU VISITA POR DM" }
-                ]
-              }
-            ],
-            valores: [
-              {
-                copy: "🤝🌍 Aprender tres idiomas es abrir la mente y el corazón a nuevas formas de ver el mundo.\n\nEn Colegio Skinner nuestra educación trilingüe va de la mano con el respeto, la empatía y la formación humana, preparando ciudadanos del mundo con principios firmes.\n\n📩 Conoce nuestro modelo integral. Envíanos un DM y agenda tu visita.\n\n#ColegioSkinner #EducaciónTrilingüe #ValoresSkinner #ComunidadSkinner #FormaciónIntegral",
-                reelCover: "CIUDADANOS DEL MUNDO CON VALORES FIRMES",
-                reelSub: "Educación trilingüe y humana • Skinner",
-                reelShoot: {
-                  location: "Patio central y aula en actividad colaborativa.",
-                  characters: "Alumnos de distintas edades trabajando en equipo en un proyecto multicultural.",
-                  shotStyle: "Planos medios cálidos y luminosos enfocando el respeto y trabajo conjunto.",
-                  script: "0-4s (Gancho): Alumnos presentando símbolos de amistad y respeto en español, inglés y francés.\n4-10s (Desarrollo): Trabajo colaborativo en mesa redonda.\n10-15s (Cierre): Sonrisa grupal frente al escudo. Texto: 'Educación trilingüe con valores • Colegio Skinner'."
-                },
-                post: {
-                  img: "Alumnos de distintos niveles trabajando juntos en un proyecto multicultural en el Colegio Skinner.",
-                  text: "FORMAMOS CIUDADANOS DEL MUNDO CON GRANDES VALORES • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Niños compartiendo lectura en tres idiomas.", text: "CURIOSIDAD, RESPETO Y APERTURA CULTURAL" },
-                  { img: "Estudiantes unidos en el patio escolar.", text: "UNA COMUNIDAD QUE EDUCA EN VALORES • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Manos unidas sobre libros en tres idiomas.", text: "TRES IDIOMAS PARA CONSTRUIR PUENTES" },
-                  { img: "Acompañamiento cercano de docentes.", text: "FORMACIÓN HUMANA EN CADA CLASE" },
-                  { img: "Convivencia armoniosa en recreo.", text: "PRINCIPIOS QUE PERDURAN TODA LA VIDA" },
-                  { img: "Colegio Skinner CDMX.", text: "AGENDA TU CITA POR DM" }
-                ]
-              }
-            ],
-            disciplina: [
-              {
-                copy: "🧭📚 Dominar español, inglés y francés requiere estructura, constancia y un programa académico riguroso.\n\nEn Colegio Skinner cada grado cuenta con metas lingüísticas claras y seguimiento continuo, logrando que nuestros alumnos avancen con disciplina y seguridad hasta la preparatoria.\n\n📩 Conoce nuestro plan trilingüe. Envíanos un DM.\n\n#ColegioSkinner #EducaciónTrilingüe #DisciplinaAcadémica #ExcelenciaSkinner #CDMX",
-                reelCover: "ESTRUCTURA TRILINGÜE NIVEL POR NIVEL",
-                reelSub: "Constancia y método • Colegio Skinner",
-                reelShoot: {
-                  location: "Aulas de preescolar, primaria, secundaria y preparatoria (secuencia progresiva).",
-                  characters: "Un alumno por nivel mostrando el avance gradual en lectura y expresión oral en 3 idiomas.",
-                  shotStyle: "Cortes rítmicos en secuencia cronológica de menor a mayor edad.",
-                  script: "0-3s (Gancho): Preescolar diciendo palabras clave en inglés y francés.\n3-10s (Desarrollo): Primaria leyendo, secundaria dialogando y preparatoria exponiendo.\n10-15s (Cierre): Escudo Skinner. Texto: 'Un método trilingüe estructurado • Agenda tu visita'."
-                },
-                post: {
-                  img: "Secuencia visual de libros y cuadernos de español, inglés y francés organizados en escritorio escolar Skinner.",
-                  text: "MÉTODO, CONSTANCIA Y DOMINIO TRILINGÜE • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Alumno estudiando con método en biblioteca.", text: "PROGRESIÓN CLARA DESDE MATERNAL A PREPA" },
-                  { img: "Estudiantes con certificaciones oficiales.", text: "LA DISCIPLINA SE REFLEJA EN RESULTADOS • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Esquema visual de aprendizaje por etapas.", text: "CADA AÑO CONSTRUYE SOBRE EL ANTERIOR" },
-                  { img: "Clases estructuradas con docentes especializados.", text: "HÁBITOS DE ESTUDIO EN TRES IDIOMAS" },
-                  { img: "Evaluaciones y certificaciones internacionales.", text: "CALIDAD ACADÉMICA VERIFICABLE" },
-                  { img: "Invitación a inscripciones Skinner.", text: "ENVÍA UN DM Y AGENDA TU RECORRIDO" }
-                ]
-              }
-            ],
-            alumnos_excelencia: [
-              {
-                copy: "🏆🌍 Nuestros alumnos trilingües son el mejor ejemplo de lo que logra una educación integral de excelencia.\n\nCapaces de desenvolverse con fluidez en español, inglés y francés y respaldados por certificaciones internacionales, destacan por su preparación académica y seguridad.\n\n📩 Conoce la comunidad donde tus hijos pueden alcanzar este nivel. Escríbenos por DM.\n\n#ColegioSkinner #AlumnosDeExcelencia #EducaciónTrilingüe #OrgulloSkinner #Cambridge",
-                reelCover: "ALUMNOS TRILINGÜES QUE DESTACAN",
-                reelSub: "Excelencia comprobada • Colegio Skinner",
-                reelShoot: {
-                  location: "Auditorio y salón de clases de preparatoria.",
-                  characters: "Alumnos destacados mostrando sus proyectos y certificaciones en inglés y francés.",
-                  shotStyle: "Planos heroicos luminosos con subtítulos claros y ritmo inspirador.",
-                  script: "0-4s (Gancho): Alumno presentando su logro académico en inglés y francés con total naturalidad.\n4-10s (Desarrollo): Compañeros recibiendo diplomas y aplausos.\n10-15s (Cierre): Grupo sonriendo frente al escudo. Texto: 'Alumnos trilingües de excelencia • Colegio Skinner'."
-                },
-                post: {
-                  img: "Estudiantes destacados del Colegio Skinner con sus diplomas y reconocimientos trilingües.",
-                  text: "TALENTO TRILINGÜE QUE ORGULLECE A NUESTRA COMUNIDAD • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Alumna exponiendo proyecto internacional.", text: "SEGURIDAD Y FLUIDEZ EN TRES IDIOMAS" },
-                  { img: "Ceremonia de reconocimientos académicos.", text: "RESULTADOS QUE INSPIRAN • AGENDA TU CITA" }
-                ],
-                c4: [
-                  { img: "Estudiantes con certificaciones Cambridge.", text: "NIVEL INTERNACIONAL DEMOSTRADO" },
-                  { img: "Participación sobresaliente en eventos académicos.", text: "LIDERAZGO Y PREPARACIÓN REAL" },
-                  { img: "40 años formando generaciones exitosas.", text: "TRADICIÓN DE EXCELENCIA EN CDMX" },
-                  { img: "Inscripciones abiertas Colegio Skinner.", text: "CONOCE NUESTRO MODELO • ENVÍA DM" }
-                ]
-              }
-            ]
-          }
+          focusNote: 'Español, inglés y francés con visión humanista; Leoncio solo en apoyo visual',
+          ideas: [
+            'apostamos por la educación trilingüe y la excelencia académica porque ser trilingüe crea oportunidades duraderas.',
+            'una formación trilingüe sólida ofrece herramientas para enfrentar los retos del mañana con criterio y apertura cultural.',
+            'mediante una educación trilingüe que abre puertas a nuevas oportunidades, nuestros alumnos fortalecen su seguridad al comunicarse.',
+            'en nuestra formación trilingüe acompañamos a alumnos que necesitan herramientas que puedan aplicar dentro y fuera del salón de clases.'
+          ],
+          ctaPool: [
+            '¡No dejes pasar la oportunidad de formar parte de nuestra comunidad! Envíanos un DM.',
+            'Ven a conocer el Colegio Skinner y sé parte de nuestra comunidad. Agenda tu cita por DM.',
+            '¡Construimos juntos un futuro lleno de posibilidades! Escríbenos por DM.'
+          ],
+          hashtags: '#ColegioSkinner #EducaciónTrilingüe #FormaciónTrilingüe #SerTrilingüeCreaOportunidades #ComunidadSkinner',
+          coverBase: 'EDUCACIÓN TRILINGÜE QUE ABRE PUERTAS',
+          subBase: 'Español • Inglés • Francés • Colegio Skinner',
+          locationPool: [
+            'Aula trilingüe interior y biblioteca escolar.',
+            'Patio central y salón de clases donde conviven actividades en español, inglés y francés.',
+            'Espacio de lectura y diálogo grupal dentro del plantel.'
+          ],
+          characterPool: [
+            'Alumnos de preescolar y primaria con uniforme oficial, docente de idiomas y Leoncio apareciendo en escena como recurso visual.',
+            'Estudiantes trabajando en equipo en español, inglés y francés con acompañamiento cercano.',
+            'Docentes guiando lectura y expresión oral en tres idiomas con Leoncio presente en pantalla.'
+          ],
+          shotPool: [
+            'Planos medios cálidos y luminosos con enfoque en el diálogo y la confianza de los alumnos.',
+            'Movimientos suaves de cámara que recorren el aula sin saturación visual.',
+            'Encuadres limpios que resaltan el trabajo en equipo y la serenidad del entorno escolar.'
+          ],
+          imgPool: [
+            'Estudiantes del Colegio Skinner trabajando en un proyecto de lectura y diálogo en español, inglés y francés con su docente.',
+            'Niños y niñas con uniforme oficial compartiendo una actividad trilingüe en un salón luminoso con Leoncio en escena.',
+            'Escena editorial cálida con libros en tres idiomas y el escudo del Colegio Skinner.'
+          ],
+          slideTexts: [
+            'EDUCACIÓN TRILINGÜE QUE ABRE PUERTAS',
+            'SER TRILINGÜE CREA OPORTUNIDADES',
+            'HERRAMIENTAS PARA LOS RETOS DEL MAÑANA',
+            'AGENDA TU VISITA Y CONOCE SKINNER'
+          ]
         },
 
         invertir: {
           label: 'Invertir en educación',
-          angles: {
-            academico: [
-              {
-                copy: "🎓💡 La mejor inversión que puedes hacer hoy por tus hijos es una educación sólida que les abra todas las puertas mañana.\n\nCon 40 años de experiencia, formación trilingüe, tecnología educativa y Preparatoria incorporada a la UNAM, Colegio Skinner convierte cada etapa escolar en una base firme para su futuro.\n\n📩 Asegura su lugar hoy. Envíanos un DM y agenda una visita personalizada.\n\n#ColegioSkinner #InvertirEnEducación #PreparatoriaUNAM #ExcelenciaAcadémica #40AñosSkinner",
-                reelCover: "LA INVERSIÓN QUE NUNCA PIERDE VALOR",
-                reelSub: "40 años formando futuros • Maternal a Prepa UNAM",
-                reelShoot: {
-                  location: "Recorrido por instalaciones clave: aula tecnológica, biblioteca y graduación/auditorio.",
-                  characters: "Estudiante de preparatoria con toga/birrete + niño de preescolar + docente.",
-                  shotStyle: "Narrativa visual de inicio a fin (storytelling de trayectoria) con transiciones fluidas.",
-                  script: "0-4s (Gancho): Toma de niño entrando a preescolar con mochila nueva.\n4-10s (Desarrollo): Cortes rápidos por laboratorio, clase trilingüe y biblioteca.\n10-15s (Cierre): Mismo enfoque en graduado de Prepa UNAM con birrete. Texto: 'La mejor inversión para su futuro • Agenda tu visita'."
-                },
-                post: {
-                  img: "Joven graduado de preparatoria con birrete y toga abrazado por sus papás sonrientes frente al escudo del Colegio Skinner.",
-                  text: "ELEGIMOS EL COLEGIO SKINNER • LA MEJOR INVERSIÓN PARA SU FUTURO"
-                },
-                c2: [
-                  { img: "Padres inscribiendo o recorriendo el colegio con ilusión.", text: "HOY ELIGES UNA EDUCACIÓN DE EXCELENCIA" },
-                  { img: "Graduado de preparatoria UNAM con diploma en mano.", text: "MAÑANA CELEBRAS SU FUTURO PROFESIONAL • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Foto estilo vintage conmemorativa '40 años formando mentes creativas'.", text: "40 AÑOS DE RESPALDO Y TRAYECTORIA EN CDMX" },
-                  { img: "Aulas equipadas con tecnología interactiva.", text: "INSTALACIONES Y MÉTODO DE VANGUARDIA" },
-                  { img: "Certificaciones internacionales Cambridge.", text: "VENTAJA ACADÉMICA Y TRILINGÜE REAL" },
-                  { img: "Familia sonriendo en el campus Skinner.", text: "INVIERTE EN LO QUE DURA TODA LA VIDA • ENVÍA DM" }
-                ]
-              }
-            ],
-            emocional: [
-              {
-                copy: "💙🏡 Hay inversiones que se miden en números y otras que se miden en sonrisas, seguridad y sueños cumplidos.\n\nCuando inviertes en la educación de tus hijos en Colegio Skinner, les regalas una comunidad que los acompaña desde preescolar hasta preparatoria, celebrando cada logro a su lado.\n\n📩 Ven a sentir la diferencia. Escríbenos por DM y agenda tu recorrido.\n\n#ColegioSkinner #ComunidadSkinner #InvertirEnEducación #OrgulloSkinner #FamiliaSkinner",
-                reelCover: "UNA INVERSIÓN QUE SE MIDE EN SUEÑOS CUMPLIDOS",
-                reelSub: "De preescolar a graduación • Comunidad Skinner",
-                reelShoot: {
-                  location: "Auditorio escolar y patio central.",
-                  characters: "Graduado abrazando a sus papás con emoción + compañeros aplaudiendo.",
-                  shotStyle: "Planos cercanos emotivos en cámara lenta suave (60fps) con luz cálida.",
-                  script: "0-4s (Gancho): Abrazo genuino entre graduado y sus papás tras recibir su diploma.\n4-10s (Desarrollo): Flashbacks de momentos felices en primaria y secundaria.\n10-15s (Cierre): Familia sonriendo a cámara. Texto: 'Cada etapa vale la pena • Conoce Colegio Skinner'."
-                },
-                post: {
-                  img: "Momento emotivo de graduación donde mamá y papá abrazan a su hijo con birrete en Colegio Skinner.",
-                  text: "EL RETORNO MÁS VALIOSO: VERLOS CUMPLIR SUS SUEÑOS • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Niño entrando feliz a su primer día de clases.", text: "TODO EMPIEZA CON UNA DECISIÓN DE AMOR" },
-                  { img: "Familia celebrando la graduación de preparatoria.", text: "Y TERMINA CON UN ORGULLO INOLVIDABLE • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Padres mirando con ternura a su hijo en festival escolar.", text: "ACOMPAÑARLOS EN CADA PASO NO TIENE PRECIO" },
-                  { img: "Amistades y maestros que dejan huella.", text: "UNA COMUNIDAD QUE IMPULSA Y CUIDA" },
-                  { img: "40 años de familias Skinner.", text: "GENERACIONES QUE CONFÍAN EN NOSOTROS" },
-                  { img: "Invitación a agendar visita.", text: "VEN A CONOCER COLEGIO SKINNER • ENVÍA DM" }
-                ]
-              }
-            ],
-            mejores_hijos: [
-              {
-                copy: "👨‍👩‍👧‍👦✨ Todo padre quiere dejarles a sus hijos las mejores herramientas para abrirse camino en la vida.\n\nInvertir en Colegio Skinner es asegurarles una formación integral, trilingüe y con incorporación a la UNAM, en un entorno donde cada alumno es visto, guiado y motivado a dar lo mejor.\n\n📩 Toma hoy la mejor decisión para ellos. Envíanos un DM y agenda tu visita.\n\n#ColegioSkinner #LoMejorParaTusHijos #InvertirEnEducación #InscripcionesAbiertas #CDMX",
-                reelCover: "LA MEJOR HERENCIA ES SU EDUCACIÓN",
-                reelSub: "Formación integral • Maternal a Prepa UNAM",
-                reelShoot: {
-                  location: "Salón de clases luminoso y patio de convivencia.",
-                  characters: "Papá y mamá acompañando a su hijo/a en el colegio + docente mostrando avances.",
-                  shotStyle: "Planos medios cálidos estilo testimonial natural.",
-                  script: "0-4s (Gancho): Papás caminando de la mano con su hijo hacia el salón Skinner.\n4-10s (Desarrollo): Niño participando feliz en clase de idiomas y tecnología.\n10-15s (Cierre): Familia sonriendo frente al escudo. Texto: 'La mejor herencia para tus hijos • Agenda tu visita'."
-                },
-                post: {
-                  img: "Papá y mamá junto a sus dos hijos con uniforme del Colegio Skinner sonriendo en el campus.",
-                  text: "LA MEJOR HERENCIA QUE PUEDES DARLES • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Niño descubriendo sus talentos en aula creativa.", text: "INVIERTE EN SU CONFIANZA Y PREPARACIÓN" },
-                  { img: "Joven listo para ingresar a la universidad.", text: "HERRAMIENTAS QUE LES DURARÁN TODA LA VIDA • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Familia tomando decisión informada en recorrido escolar.", text: "ELEGIR BIEN HOY CAMBIA SU MAÑANA" },
-                  { img: "Educación trilingüe y tecnológica.", text: "PREPARACIÓN COMPLETA EN UN SOLO COLEGIO" },
-                  { img: "Atención cercana y personalizada.", text: "CADA ALUMNO IMPORTA Y DESTACA" },
-                  { img: "Escudo Colegio Skinner.", text: "AGENDA TU VISITA POR DM" }
-                ]
-              }
-            ],
-            aspiracional: [
-              {
-                copy: "👑🎓 Quienes piensan en grande invierten en entornos educativos que exigen, inspiran y proyectan hacia la excelencia.\n\nEn Colegio Skinner, 40 años de prestigio, educación trilingüe y Preparatoria incorporada a la UNAM respaldan una formación diseñada para estudiantes que buscan destacar.\n\n📩 Asegura su lugar en una institución de primer nivel. Envíanos un DM.\n\n#ColegioSkinner #InvertirEnExcelencia #LíderesSkinner #PreparatoriaUNAM #PrestigioCDMX",
-                reelCover: "INVIERTE EN UN ENTORNO DE ALTO NIVEL",
-                reelSub: "40 años de prestigio • Preparatoria UNAM",
-                reelShoot: {
-                  location: "Auditorio, biblioteca y aula de preparatoria.",
-                  characters: "Estudiantes de preparatoria con uniforme impecable y porte seguro.",
-                  shotStyle: "Planos arquitectónicos limpios y contrapicados elegantes.",
-                  script: "0-3s (Gancho): Plano limpio del escudo institucional y entrada del campus.\n3-10s (Desarrollo): Estudiantes de alto rendimiento en clase, laboratorio y auditorio.\n10-15s (Cierre): Retrato grupal ejecutivo. Texto: 'Invierte en su máximo potencial • Colegio Skinner'."
-                },
-                post: {
-                  img: "Retrato editorial de estudiante de preparatoria Skinner en biblioteca con iluminación natural elegante.",
-                  text: "CUANDO INVIERTES EN EXCELENCIA, LOS RESULTADOS HABLAN • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Campus y aulas modernas del Colegio Skinner.", text: "UN ENTORNO QUE IMPULSA EL ALTO RENDIMIENTO" },
-                  { img: "Estudiantes graduados con distinción.", text: "40 AÑOS FORMANDO LÍDERES EN CDMX • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Escudo Colegio Skinner sobre fondo azul marino.", text: "PRESTIGIO Y SOLIDEZ ACADÉMICA" },
-                  { img: "Clase de nivel preparatoria UNAM.", text: "EXIGENCIA QUE PREPARA PARA LA UNIVERSIDAD" },
-                  { img: "Certificaciones internacionales Cambridge.", text: "CREDENCIALES DE VALOR GLOBAL" },
-                  { img: "Inscripciones abiertas.", text: "AGENDA TU CITA PRIVADA POR DM" }
-                ]
-              }
-            ],
-            mejor_futuro: [
-              {
-                copy: "🚀📈 Cada peso invertido en una educación innovadora se multiplica en oportunidades profesionales para tus hijos.\n\nEn Colegio Skinner combinamos idiomas certificados, tecnología y Preparatoria UNAM para prepararlos ante los retos reales del mañana.\n\n📩 Empieza hoy a construir su ventaja competitiva. Escríbenos por DM.\n\n#ColegioSkinner #InvertirEnElFuturo #InnovaciónEducativa #PrepaUNAM #InscripcionesAbiertas",
-                reelCover: "EL MEJOR RETORNO DE INVERSIÓN: SU FUTURO",
-                reelSub: "Tecnología + Idiomas + Prepa UNAM",
-                reelShoot: {
-                  location: "Laboratorio de cómputo y salón interactivo.",
-                  characters: "Alumnos trabajando con tecnología moderna y docente guiando proyecto.",
-                  shotStyle: "Transiciones dinámicas hacia adelante con gráficos limpios de crecimiento.",
-                  script: "0-4s (Gancho): Alumno resolviendo reto tecnológico en pantalla interactiva.\n4-10s (Desarrollo): Escenas de idiomas, ciencias y trabajo en equipo.\n10-15s (Cierre): Alumno mirando al frente con seguridad. Texto: 'Invierte hoy en el mundo de mañana • Agenda tu visita'."
-                },
-                post: {
-                  img: "Joven estudiante frente a pizarrón interactivo con gráficos de crecimiento y el escudo del Colegio Skinner.",
-                  text: "INVIERTE HOY EN LAS HERRAMIENTAS DEL MAÑANA • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Alumnos aprendiendo tecnología e idiomas.", text: "COMPETENCIAS REALES PARA EL SIGLO XXI" },
-                  { img: "Graduado con pase hacia la educación superior.", text: "UN FUTURO CON MÁS OPORTUNIDADES • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Aula moderna con pantallas digitales.", text: "EDUCACIÓN ACTUALIZADA AL MUNDO REAL" },
-                  { img: "Dominio de inglés y francés.", text: "ACCESO A MERCADOS Y UNIVERSIDADES GLOBALES" },
-                  { img: "Incorporación a la UNAM.", text: "RESPALDO ACADÉMICO DE PRIMER NIVEL" },
-                  { img: "Colegio Skinner CDMX.", text: "AGENDA TU VISITA POR DM" }
-                ]
-              }
-            ],
-            valores: [
-              {
-                copy: "🤝💛 Invertir en educación también es elegir qué valores van a guiar las decisiones de tus hijos toda su vida.\n\nEn Colegio Skinner cultivamos la integridad, el respeto y la responsabilidad social junto con la excelencia académica, formando personas completas desde preescolar hasta preparatoria.\n\n📩 Conoce una escuela con alma y principios. Agenda tu visita por DM.\n\n#ColegioSkinner #InvertirEnValores #FormaciónIntegral #ComunidadSkinner #CDMX",
-                reelCover: "INVIERTE EN PRINCIPIOS QUE DURAN SIEMPRE",
-                reelSub: "Excelencia académica + Valores • Skinner",
-                reelShoot: {
-                  location: "Patio de convivencia y salón de clases.",
-                  characters: "Alumnos colaborando con respeto, docentes cercanos y familias.",
-                  shotStyle: "Planos medios cálidos y luminosos.",
-                  script: "0-4s (Gancho): Gesto de apoyo y respeto entre alumnos en el patio.\n4-10s (Desarrollo): Convivencia sana, trabajo en equipo y guía docente.\n10-15s (Cierre): Grupo sonriendo unido. Texto: 'Valores que valen para toda la vida • Colegio Skinner'."
-                },
-                post: {
-                  img: "Estudiantes y docentes compartiendo una actividad comunitaria con sonrisas genuinas en Colegio Skinner.",
-                  text: "CONOCIMIENTO CON PRINCIPIOS: LA MEJOR INVERSIÓN • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Niños trabajando con respeto y empatía.", text: "EDUCACIÓN HUMANA DESDE LOS PRIMEROS AÑOS" },
-                  { img: "Jóvenes íntegros y comprometidos.", text: "PRINCIPIOS SÓLIDOS PARA TODA LA VIDA • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Convivencia escolar positiva.", text: "UN ENTORNO DONDE SE PRACTICAN LOS VALORES" },
-                  { img: "Acompañamiento docente cercano.", text: "FORMACIÓN INTEGRAL EN CADA ETAPA" },
-                  { img: "40 años de confianza familiar.", text: "UNA COMUNIDAD CON IDENTIDAD Y RESPETO" },
-                  { img: "Invitación a inscripciones.", text: "AGENDA TU CITA POR DM" }
-                ]
-              }
-            ],
-            disciplina: [
-              {
-                copy: "🧭📚 La disciplina y los hábitos de estudio son activos que acompañan a tus hijos en cualquier carrera que elijan.\n\nEn Colegio Skinner invertimos dedicación diaria en formar estudiantes organizados, constantes y preparados, con una estructura clara desde Maternal hasta Preparatoria UNAM.\n\n📩 Conoce nuestro sistema educativo. Envíanos un DM.\n\n#ColegioSkinner #DisciplinaYExcelencia #InvertirEnEducación #PreparatoriaUNAM #CDMX",
-                reelCover: "HÁBITOS Y DISCIPLINA QUE CONSTRUYEN ÉXITO",
-                reelSub: "Estructura académica • Colegio Skinner",
-                reelShoot: {
-                  location: "Biblioteca, salón de clases y cancha deportiva.",
-                  characters: "Alumnos enfocados en estudio, apuntes ordenados y práctica deportiva.",
-                  shotStyle: "Cortes rítmicos dinámicos que muestran enfoque y constancia.",
-                  script: "0-3s (Gancho): Toma limpia de estudio concentrado en biblioteca.\n3-10s (Desarrollo): Participación ordenada en clase y entrenamiento deportivo.\n10-15s (Cierre): Alumno satisfecho con sus resultados. Texto: 'Estructura que forma carácter • Colegio Skinner'."
-                },
-                post: {
-                  img: "Alumno de preparatoria estudiando con disciplina en la biblioteca del Colegio Skinner.",
-                  text: "HÁBITOS DE ESTUDIO QUE DURAN TODA LA VIDA • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Clase estructurada con participación activa.", text: "CONSTANCIA Y ORGANIZACIÓN EN CADA GRADO" },
-                  { img: "Graduado listo para retos universitarios.", text: "PREPARADOS PARA EXIGENCIAS REALES • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Cuadernos y método de estudio Skinner.", text: "MÉTODO CLARO DESDE PREESCOLAR" },
-                  { img: "Seguimiento académico personalizado.", text: "ACOMPAÑAMIENTO CONSTANTE" },
-                  { img: "Deporte y academia en equilibrio.", text: "DISCIPLINA INTEGRAL" },
-                  { img: "Inscripciones abiertas.", text: "AGENDA TU VISITA POR DM" }
-                ]
-              }
-            ],
-            alumnos_excelencia: [
-              {
-                copy: "🏆🎓 El mejor comprobante de una buena inversión educativa son los logros reales de sus estudiantes.\n\nEn Colegio Skinner celebramos generaciones de alumnos sobresalientes en certificaciones Cambridge, concursos académicos y admisiones universitarias desde hace 40 años.\n\n📩 Ven a conocer cómo impulsamos el talento de tus hijos. Escríbenos por DM.\n\n#ColegioSkinner #AlumnosDeExcelencia #InvertirEnEducación #OrgulloSkinner #40Años",
-                reelCover: "RESULTADOS REALES EN CADA GENERACIÓN",
-                reelSub: "40 años de alumnos sobresalientes • Skinner",
-                reelShoot: {
-                  location: "Auditorio escolar y galería/muro de reconocimientos.",
-                  characters: "Alumnos con medallas, certificados Cambridge y diplomas universitarios.",
-                  shotStyle: "Planos heroicos luminosos con transiciones limpias.",
-                  script: "0-4s (Gancho): Alumnos mostrando reconocimientos y certificados internacionales.\n4-10s (Desarrollo): Ceremonia de logros y aplausos de docentes y familias.\n10-15s (Cierre): Grupo frente al escudo institucional. Texto: 'Invierte donde los logros suceden • Agenda tu visita'."
-                },
-                post: {
-                  img: "Alumnos del Colegio Skinner celebrando con sus diplomas y medallas académicas en el auditorio.",
-                  text: "40 AÑOS DE RESULTADOS QUE HABLAN POR SÍ MISMOS • COLEGIO SKINNER"
-                },
-                c2: [
-                  { img: "Entrega de reconocimientos y certificaciones.", text: "LOGROS COMPROBADOS EN CADA GENERACIÓN" },
-                  { img: "Nuevo alumno integrándose a la comunidad.", text: "EL PRÓXIMO CASO DE ÉXITO PUEDE SER TU HIJO • VISÍTANOS" }
-                ],
-                c4: [
-                  { img: "Certificados Cambridge oficiales.", text: "EXCELENCIA EN IDIOMAS CERTIFICADA" },
-                  { img: "Preparatoria incorporada a la UNAM.", text: "ALTO NIVEL ACADÉMICO COMPROBADO" },
-                  { img: "40 años de historia en CDMX.", text: "TRAYECTORIA QUE RESPALDA TU INVERSIÓN" },
-                  { img: "Inscripciones abiertas Colegio Skinner.", text: "AGENDA TU RECORRIDO POR DM" }
-                ]
-              }
-            ]
-          }
+          focusNote: 'Formación de los hijos con valor duradero; estilo tradicional y cálido',
+          ideas: [
+            'elegir una escuela también es elegir el futuro de tus hijos; ante los retos del futuro, la preparación es clave.',
+            'acompañamos a nuestros estudiantes con herramientas para enfrentar los retos del mañana y una comunidad que los acompaña desde maternal hasta preparatoria.',
+            'nuestros profesores impulsan a nuestros estudiantes a llegar más lejos, combinando excelencia académica y una educación trilingüe que abre puertas a nuevas oportunidades.',
+            'ofrecemos formación desde preescolar hasta preparatoria, ¡con incorporación a la UNAM!, para que puedan crecer y construir su futuro en el Colegio Skinner.'
+          ],
+          ctaPool: [
+            '¡Construimos juntos un futuro lleno de posibilidades! Envíanos un DM y agenda tu visita.',
+            'Asegura tu lugar en nuestra comunidad Skinner. Escríbenos por DM.',
+            'Ven a conocer el Colegio Skinner y sé parte de nuestra comunidad. Envíanos un DM.'
+          ],
+          hashtags: '#ColegioSkinner #ElegirElFuturoDeTusHijos #LaPreparaciónEsClave #RetosDelFuturo #FamiliaSkinner',
+          coverBase: 'ELEGIR UNA ESCUELA ES ELEGIR EL FUTURO DE TUS HIJOS',
+          subBase: 'La preparación es clave • Colegio Skinner',
+          locationPool: [
+            'Salón de clases luminoso, biblioteca y patio principal del colegio.',
+            'Espacios de estudio y convivencia donde se refleja el orden y la calidez institucional.',
+            'Recorrido por aulas de primaria y preescolar con luz natural.'
+          ],
+          characterPool: [
+            'Padres de familia, alumnos con uniforme oficial y docentes conversando con cercanía, con Leoncio en pantalla en transición breve.',
+            'Alumnos concentrados en su aprendizaje junto a su maestra en un aula luminosa.',
+            'Estudiantes realizando actividades formativas con actitud serena y comprometida.'
+          ],
+          shotPool: [
+            'Planos medios estables y cálidos que transmiten confianza, solidez y tranquilidad familiar.',
+            'Recorrido pausado por las instalaciones resaltando el orden y el ambiente humano.',
+            'Primeros planos limpios de sonrisas genuinas y trabajo en clase.'
+          ],
+          imgPool: [
+            'Padres y alumnos sonriendo con serenidad en las instalaciones del Colegio Skinner con el escudo institucional.',
+            'Estudiante concentrado en su estudio acompañado por su docente en un aula luminosa.',
+            'Composición cálida sobre la importancia de formar hoy a los hijos con bases firmes.'
+          ],
+          slideTexts: [
+            'ELEGIR ESCUELA ES ELEGIR SU FUTURO',
+            'ANTE LOS RETOS DEL FUTURO, LA PREPARACIÓN ES CLAVE',
+            'CRECER Y CONSTRUIR SU FUTURO EN SKINNER',
+            'CONOCE COLEGIO SKINNER • ENVÍA UN DM'
+          ]
+        },
+
+        preescolar: {
+          label: 'Preescolar (desde 1 año)',
+          focusNote: 'Prioridad: ingreso desde 1 año, atención personalizada e idiomas tempranos',
+          ideas: [
+            'recibimos a los pequeños desde 1 año en su modalidad más temprana, con atención personalizada, educación trilingüe y el respaldo de una comunidad que los acompaña desde maternal hasta preparatoria.',
+            'desde los primeros pasos brindamos herramientas para que nuestros alumnos comprendan, desarrollen sus habilidades y se acerquen a los idiomas con calidez.',
+            'la preparación es clave desde la infancia: nuestros profesores impulsan a nuestros estudiantes a llegar más lejos con paciencia, cuidado cercano y atención individual.',
+            'elegir una escuela también es elegir el futuro de tus hijos; en Preescolar Skinner comienzan a crecer y construir su futuro en un ambiente seguro y familiar.'
+          ],
+          ctaPool: [
+            'Ven a conocer el Colegio Skinner y sé parte de nuestra comunidad. Agenda tu recorrido por DM.',
+            '¡No dejes pasar la oportunidad de formar parte de nuestra comunidad! Envíanos un DM.',
+            'Asegura tu lugar en nuestra comunidad Skinner. Escríbenos por DM.'
+          ],
+          hashtags: '#ColegioSkinner #PreescolarSkinner #Desde1Año #AtenciónPersonalizada #EducaciónTrilingüe',
+          coverBase: 'PREESCOLAR DESDE 1 AÑO: ATENCIÓN E IDIOMAS',
+          subBase: 'Cuidado cercano desde sus primeros pasos',
+          locationPool: [
+            'Salón de preescolar interior, acogedor, seguro y con iluminación suave.',
+            'Área de estimulación temprana y juego guiado con material didáctico.',
+            'Jardín o patio protegido donde los pequeños conviven con su maestra y Leoncio.'
+          ],
+          characterPool: [
+            'Niños desde 1 año y preescolares con uniforme o vestimenta cómoda escolar, maestra de atención personalizada y Leoncio en pantalla.',
+            'Maestra acompañando de cerca a dos pequeños en actividad de lenguaje e idiomas, con Leoncio saludando suavemente.',
+            'Niños de preescolar sonriendo con confianza junto a su educadora.'
+          ],
+          shotPool: [
+            'Planos cercanos y suaves a la altura de los niños, con iluminación cálida y movimientos lentos.',
+            'Toma delicada y respetuosa mostrando el cuidado, la paciencia y la cercanía de las maestras.',
+            'Encuadres limpios y luminosos que transmiten seguridad para los padres.'
+          ],
+          imgPool: [
+            'Fotografía tierna y luminosa de niños de preescolar (desde 1 año) en un salón acogedor acompañados por su maestra y Leoncio en escena.',
+            'Educadora brindando atención personalizada a un pequeño en actividad de idiomas en el aula de preescolar.',
+            'Escena cálida y segura de aprendizaje temprano en Preescolar Colegio Skinner.'
+          ],
+          slideTexts: [
+            'INGRESO DESDE 1 AÑO CON ATENCIÓN CERCANA',
+            'HERRAMIENTAS PARA DESARROLLAR SUS HABILIDADES',
+            'EDUCACIÓN TRILINGÜE DESDE PEQUEÑOS',
+            'AGENDA TU VISITA A PREESCOLAR POR DM'
+          ]
+        },
+
+        emprendedores: {
+          label: 'Emprendedores a Finanzas',
+          focusNote: 'Emprendedores en primaria y secundaria → Finanzas en preparatoria; entrevista online con exalumno (producción)',
+          ideas: [
+            'ante los retos del futuro, la preparación es clave: nuestra materia de Emprendedores inicia en primaria, continúa en secundaria y se transforma en Finanzas en preparatoria.',
+            'formamos alumnos que necesitan herramientas que puedan aplicar dentro y fuera del salón de clases, conectando sus proyectos escolares con experiencias reales de exalumnos emprendedores.',
+            'brindamos herramientas para enfrentar los retos del mañana, desarrollando criterio, iniciativa responsable y educación financiera desde la escuela.',
+            'nuestros profesores impulsan a nuestros estudiantes a llegar más lejos, dándoles herramientas para que nuestros alumnos comprendan y desarrollen sus habilidades prácticas.'
+          ],
+          ctaPool: [
+            '¡Construimos juntos un futuro lleno de posibilidades! Envíanos un DM para conocer nuestro modelo.',
+            'Ven a conocer el Colegio Skinner y sé parte de nuestra comunidad. Escríbenos por DM.',
+            'Asegura tu lugar en nuestra comunidad Skinner. Solicita informes por DM.'
+          ],
+          hashtags: '#ColegioSkinner #Emprendedores #Finanzas #HerramientasParaElMañana #LaPreparaciónEsClave',
+          coverBase: 'DE EMPRENDEDORES A FINANZAS: HERRAMIENTAS REALES',
+          subBase: 'Primaria y secundaria → Finanzas en prepa',
+          locationPool: [
+            'Salón de clases de primaria y secundaria y aula de preparatoria donde se abordan proyectos y finanzas.',
+            'Espacio de trabajo grupal y sesión de entrevista online con exalumno emprendedor (seguimiento de Olga en producción).',
+            'Aula interior con pizarra, cuadernos y conversación guiada por el docente.'
+          ],
+          characterPool: [
+            'Alumnos de primaria y secundaria en clase de Emprendedores, jóvenes en Finanzas, docente y exalumno emprendedor en pantalla/videollamada.',
+            'Estudiantes presentando ideas ordenadas con apoyo de su docente, con Leoncio en breve aparición visual de apoyo.',
+            'Grupo participando con atención en dinámica de proyectos y finanzas escolares.'
+          ],
+          shotPool: [
+            'Planos medios claros alternando el aula presencial con la pantalla de entrevista online con el exalumno.',
+            'Cámara estable y limpia enfocada en el diálogo, los apuntes y la participación de los alumnos.',
+            'Transiciones sencillas que muestran la continuidad desde Emprendedores hasta Finanzas.'
+          ],
+          imgPool: [
+            'Alumnos del Colegio Skinner trabajando en un proyecto de Emprendedores y Finanzas con su docente en un aula luminosa.',
+            'Estudiantes participando en una entrevista online con un exalumno emprendedor dentro del aula.',
+            'Escena ordenada y formativa mostrando cuadernos, trabajo en equipo y el escudo del Colegio Skinner.'
+          ],
+          slideTexts: [
+            'EMPRENDEDORES EN PRIMARIA Y SECUNDARIA',
+            'FINANZAS EN PREPARATORIA PARA LA VIDA REAL',
+            'HERRAMIENTAS DENTRO Y FUERA DEL SALÓN',
+            'CONOCE MÁS SOBRE NUESTRAS MATERIAS'
+          ]
+        },
+
+        computacion: {
+          label: 'Cómputo y certificaciones',
+          focusNote: 'Certificaciones en Cómputo desde 3° de preescolar (datos con Jess); Leoncio solo en recurso visual',
+          ideas: [
+            'integramos tecnología que impulsa el aprendizaje con certificaciones en Cómputo desde 3° de preescolar.',
+            'sabemos que hoy se requieren herramientas que puedan aplicar dentro y fuera del salón de clases; por eso nuestras certificaciones en Cómputo comienzan desde 3° de preescolar.',
+            'ante los retos del futuro, la preparación es clave: el programa de Cómputo ofrece herramientas para que nuestros alumnos comprendan y desarrollen sus habilidades digitales con orden.',
+            'con tecnología que impulsa el aprendizaje y certificaciones respaldadas desde 3° de preescolar, preparamos herramientas para enfrentar los retos del mañana.'
+          ],
+          ctaPool: [
+            '¡No dejes pasar la oportunidad de formar parte de nuestra comunidad! Envíanos un DM.',
+            '¡Construimos juntos un futuro lleno de posibilidades! Solicita informes por DM.',
+            'Asegura tu lugar en nuestra comunidad Skinner. Escríbenos por DM.'
+          ],
+          hashtags: '#ColegioSkinner #TecnologíaQueImpulsaElAprendizaje #Cómputo #Certificaciones #3oPreescolar',
+          coverBase: 'TECNOLOGÍA QUE IMPULSA EL APRENDIZAJE',
+          subBase: 'Certificaciones en Cómputo desde 3° de preescolar',
+          locationPool: [
+            'Laboratorio de cómputo interior con equipos listos y guía directa del docente.',
+            'Salón de 3° de preescolar y aula de cómputo durante una práctica guiada.',
+            'Espacio de trabajo donde los alumnos realizan ejercicios ordenados en equipo.'
+          ],
+          characterPool: [
+            'Niños de 3° de preescolar y alumnos de grados superiores trabajando en cómputo con su docente, y Leoncio en pantalla como recurso visual.',
+            'Docente de cómputo explicando paso a paso a un grupo atento con Leoncio saludando en escena.',
+            'Alumnos mostrando su avance en cómputo con actitud tranquila y concentrada.'
+          ],
+          shotPool: [
+            'Planos medios y detalles limpios de manos en teclado/ratón y rostros concentrados de los niños.',
+            'Cámara suave y estable mostrando el orden del laboratorio y la guía del docente.',
+            'Encuadres claros sin efectos exagerados, fieles al estilo tradicional y cálido del colegio.'
+          ],
+          imgPool: [
+            'Niños de 3° de preescolar y alumnos del Colegio Skinner realizando actividades guiadas de cómputo en un aula luminosa con Leoncio en escena.',
+            'Docente acompañando de cerca a estudiantes en el laboratorio de cómputo con actitud concentrada.',
+            'Imagen editorial limpia sobre el programa de cómputo y certificaciones en Colegio Skinner.'
+          ],
+          slideTexts: [
+            'TECNOLOGÍA QUE IMPULSA EL APRENDIZAJE',
+            'CERTIFICACIONES DESDE 3° DE PREESCOLAR',
+            'HERRAMIENTAS PARA LOS RETOS DEL MAÑANA',
+            'SOLICITA INFORMACIÓN POR DM'
+          ]
+        },
+
+        navidad: {
+          label: 'Festivales (16 y 17 dic)',
+          focusNote: 'Festivales navideños 16 y 17 de diciembre; Match presente para testigo en video (prioridad de Olga)',
+          ideas: [
+            'este 16 y 17 de diciembre celebramos nuestros festivales navideños junto a una comunidad que los acompaña desde maternal hasta preparatoria.',
+            'la Navidad en Colegio Skinner une a familias, alumnos y profesores que impulsan a nuestros estudiantes a llegar más lejos en cada etapa.',
+            'compartir estas fechas del 16 y 17 de diciembre fortalece los lazos de quienes eligen crecer y construir su futuro en el Colegio Skinner.',
+            'cada festival navideño refleja los valores, la cercanía y el espíritu familiar de nuestra comunidad escolar.'
+          ],
+          ctaPool: [
+            'Ven a conocer el Colegio Skinner y sé parte de nuestra comunidad. ¡Te esperamos este 16 y 17 de diciembre!',
+            '¡Construimos juntos un futuro lleno de posibilidades! Comparte estas fechas con nuestra familia Skinner.',
+            '¡No dejes pasar la oportunidad de formar parte de nuestra comunidad! Escríbenos por DM.'
+          ],
+          hashtags: '#ColegioSkinner #FestivalesNavideños #16Y17DeDiciembre #ComunidadSkinner #FamiliaSkinner',
+          coverBase: 'FESTIVALES NAVIDEÑOS: 16 Y 17 DE DICIEMBRE',
+          subBase: 'Unión familiar, tradición y testigo en video con Match',
+          locationPool: [
+            'Auditorio o patio principal dispuesto para los festivales navideños del 16 y 17 de diciembre.',
+            'Escenario y zona de familias donde Match realiza el registro y testigo en video.',
+            'Espacio de convivencia navideña con alumnos, docentes, familias y Leoncio en pantalla.'
+          ],
+          characterPool: [
+            'Alumnos en presentación navideña, familias asistentes, Match tomando testigo en video y Leoncio apareciendo en escena navideña.',
+            'Docentes y alumnos en el escenario durante el festival, con Match registrando en video y Leoncio saludando en pantalla.',
+            'Familias compartiendo la jornada navideña mientras Match captura el testigo en video.'
+          ],
+          shotPool: [
+            'Planos generales y medios cálidos del festival, combinados con tomas de respaldo y testigo en video de Match.',
+            'Cámara estable con iluminación festiva cálida, capturando miradas de orgullo familiar y presentaciones.',
+            'Planos secuencia suaves que conservan la calidez de una celebración escolar tradicional.'
+          ],
+          imgPool: [
+            'Escena cálida y luminosa de festival navideño en Colegio Skinner con alumnos, familias y Leoncio en escena navideña.',
+            'Registro de ambiente navideño escolar con presentación de alumnos y cámara de video tomando testigo para la comunidad.',
+            'Tarjeta editorial cálida anunciando los festivales navideños del 16 y 17 de diciembre en Colegio Skinner.'
+          ],
+          slideTexts: [
+            'FESTIVALES NAVIDEÑOS: 16 Y 17 DE DICIEMBRE',
+            'TRADICIÓN Y UNIÓN EN FAMILIA SKINNER',
+            'MATCH PRESENTE CON TESTIGO EN VIDEO',
+            'SÉ PARTE DE NUESTRA COMUNIDAD'
+          ]
         }
       };
 
-      /* Plantillas dinámicas para cualquier tema personalizado creado por el usuario */
-      var CUSTOM_ANGLE_BLUEPRINTS = {
+      var ANGLE_META = {
         academico: {
-          hook: "🎓✨ En Colegio Skinner llevamos {TEMA} al siguiente nivel con rigor académico, tecnología educativa y un plan estructurado desde Maternal hasta Preparatoria incorporada a la UNAM.",
-          body: "Integramos {TEMA} dentro de nuestro modelo trilingüe para que cada alumno desarrolle pensamiento crítico, curiosidad y herramientas reales para destacar en la universidad.",
-          cta: "📩 Conoce cómo impulsamos {TEMA} en cada etapa. Envíanos un DM y agenda tu visita personalizada.",
-          hashtags: "#ColegioSkinner #ExcelenciaAcadémica #PreparatoriaUNAM #EducaciónTrilingüe #InscripcionesAbiertas",
-          cover: "{TEMA_UP}: EXCELENCIA QUE SE DEMUESTRA",
-          sub: "Modelo integral • Maternal a Prepa UNAM",
-          location: "Aula interactiva especializada / laboratorio y salón de clases (interior).",
-          characters: "Alumnos de primaria y preparatoria trabajando activamente en {TEMA} + docente especialista.",
-          shotStyle: "Planos detalle en movimiento (push-in) combinados con planos medios de explicación en pizarrón digital.",
-          script: "0-3s (Gancho): Primer plano dinámico de alumnos en plena actividad de {TEMA}.\n3-10s (Desarrollo): Docente guía el aprendizaje con tecnología y participación bilingüe.\n10-15s (Cierre): Escudo institucional. Texto: '{TEMA_UP} en Colegio Skinner • Agenda tu visita por DM'."
+          label: 'Académico',
+          openers: [
+            'Ante los retos del futuro, la preparación es clave.',
+            'La excelencia académica y una educación trilingüe que abre puertas a nuevas oportunidades comienzan con bases firmes.',
+            'Formamos alumnos que necesitan herramientas que puedan aplicar dentro y fuera del salón de clases.'
+          ]
         },
         emocional: {
-          hook: "💙🏫 Hay aprendizajes que se quedan en el cuaderno y otros que se quedan en el corazón para siempre: así vivimos {TEMA} en Colegio Skinner.",
-          body: "Desde sus primeros pasos en preescolar hasta preparatoria, acompañamos a nuestros alumnos para que disfruten {TEMA} rodeados de amigos, risas y maestros que los inspiran todos los días.",
-          cta: "✨ Ven a sentir la calidez de nuestra comunidad. Escríbenos por DM y agenda un recorrido.",
-          hashtags: "#ColegioSkinner #ComunidadSkinner #OrgulloSkinner #VidaEscolar #CDMX",
-          cover: "ASÍ SE VIVE {TEMA_UP} EN SKINNER",
-          sub: "Aprender con alegría • Comunidad Skinner",
-          location: "Patio central techado con velaria y salón de convivencia.",
-          characters: "Alumnos de distintas edades disfrutando {TEMA} con sonrisas genuinas + Leoncio animando.",
-          shotStyle: "Cámara en mano cálida y cercana con cámara lenta suave (60fps) en gestos de alegría y compañerismo.",
-          script: "0-4s (Gancho): Reacción genuina de emoción y sonrisas de alumnos practicando {TEMA}.\n4-10s (Desarrollo): Compañeros colaborando y chocando los cinco junto a Leoncio.\n10-15s (Cierre): Abrazo grupal en el patio. Texto: 'Aquí {TEMA} se disfruta • Conoce Colegio Skinner'."
+          label: 'Emocional y comunidad',
+          openers: [
+            'Crecer en una comunidad que los acompaña desde maternal hasta preparatoria deja huella para toda la vida.',
+            'Contar con profesores que impulsan a nuestros estudiantes a llegar más lejos hace de cada día una experiencia cercana.',
+            'La calidez humana y el acompañamiento diario fortalecen la confianza de cada alumno.'
+          ]
         },
         mejores_hijos: {
-          hook: "👨‍👩‍👧‍👦✨ Darle a tus hijos la oportunidad de desarrollar {TEMA} en un entorno seguro, cercano y de primer nivel marca toda la diferencia en su crecimiento.",
-          body: "En Colegio Skinner cuidamos cada detalle desde Maternal hasta Preparatoria UNAM para que tus hijos descubran sus talentos en {TEMA} con atención personalizada y formación trilingüe.",
-          cta: "📩 Dale a tus hijos el mejor lugar para florecer. Envíanos un DM y agenda tu visita.",
-          hashtags: "#ColegioSkinner #LoMejorParaTusHijos #FormaciónIntegral #InscripcionesAbiertas #CDMX",
-          cover: "LO MEJOR PARA TUS HIJOS: {TEMA_UP}",
-          sub: "Cuidamos cada etapa • Maternal a Prepa UNAM",
-          location: "Recorrido guiado por aulas luminosas y áreas especializadas del plantel.",
-          characters: "Papás observando orgullosos a su hijo/a participar en {TEMA} junto a su docente.",
-          shotStyle: "Toma seguimiento estilo documental cercano (over-the-shoulder) mostrando la sonrisa de los padres.",
-          script: "0-4s (Gancho): Papás mirando con orgullo cómo su hijo participa con seguridad en {TEMA}.\n4-10s (Desarrollo): Muestra del acompañamiento cercano de los docentes Skinner.\n10-15s (Cierre): Familia sonriendo en el campus. Texto: 'Lo mejor para tus hijos • Agenda tu cita por DM'."
+          label: 'Perspectiva de "Lo mejor para los hijos"',
+          openers: [
+            'Elegir una escuela también es elegir el futuro de tus hijos.',
+            'Cuando pensamos en lo mejor para nuestros hijos, sabemos que la preparación es clave.',
+            'Brindarles herramientas para enfrentar los retos del mañana es una decisión que transforma su camino.'
+          ]
         },
         aspiracional: {
-          hook: "👑🚀 En Colegio Skinner no seguimos tendencias: formamos a los líderes que destacan en {TEMA} y marcan la pauta dentro y fuera del aula.",
-          body: "Con 40 años de prestigio en CDMX, educación trilingüe y Preparatoria incorporada a la UNAM, impulsamos {TEMA} con estándares de alto nivel para estudiantes que apuntan alto.",
-          cta: "📩 Asegura su lugar en la nueva generación Skinner. Envíanos un DM para agendar una visita privada.",
-          hashtags: "#ColegioSkinner #LíderesDelMañana #ExcelenciaCDMX #PreparatoriaUNAM #OrgulloSkinner",
-          cover: "{TEMA_UP} A NIVEL DE LÍDERES",
-          sub: "40 años de prestigio • Colegio Skinner",
-          location: "Auditorio institucional y aula moderna de preparatoria.",
-          characters: "Estudiantes de preparatoria con uniforme impecable presentando resultados sobresalientes en {TEMA}.",
-          shotStyle: "Planos contrapicados elegantes, iluminación limpia y cortes editoriales de alto impacto.",
-          script: "0-3s (Gancho): Contra-picado de estudiante de preparatoria demostrando dominio en {TEMA}.\n3-10s (Desarrollo): Presentación segura en auditorio y trabajo de alto nivel.\n10-15s (Cierre): Escudo institucional. Texto: 'Donde los mejores destacan • Colegio Skinner'."
+          label: 'Aspiracional, sólo los mejores estudian en Skinner',
+          openers: [
+            'Sólo los mejores estudian en Skinner cuando se busca excelencia académica y una educación trilingüe que abre puertas a nuevas oportunidades.',
+            'Quienes aspiran a crecer y construir su futuro en el Colegio Skinner saben que la preparación es clave.',
+            'Formación desde preescolar hasta preparatoria, ¡con incorporación a la UNAM!, para quienes buscan llegar más lejos.'
+          ]
         },
         mejor_futuro: {
-          hook: "🚀🌍 El futuro pertenece a quienes se preparan hoy: por eso en Colegio Skinner impulsamos {TEMA} como pilar clave para los retos del mañana.",
-          body: "Combinamos {TEMA} con dominio trilingüe, innovación tecnológica y Preparatoria UNAM para que tus hijos construyan desde hoy el puente hacia las mejores universidades.",
-          cta: "📩 Invierte hoy en el mañana de tus hijos. Escríbenos por DM y agenda tu visita.",
-          hashtags: "#ColegioSkinner #FuturoConSkinner #InnovaciónEducativa #PrepaUNAM #InscripcionesAbiertas",
-          cover: "{TEMA_UP}: SU VENTAJA PARA EL FUTURO",
-          sub: "Innovación + Trilingüe + Prepa UNAM",
-          location: "Laboratorio tecnológico / aula digital y patio principal.",
-          characters: "Alumnos de secundaria y preparatoria integrando tecnología e idiomas en {TEMA}.",
-          shotStyle: "Movimientos dinámicos hacia adelante (push-in) y cortes ágiles sincronizados con ritmo moderno.",
-          script: "0-4s (Gancho): Alumno interactuando con herramientas modernas aplicadas a {TEMA}.\n4-10s (Desarrollo): Conexión con inglés/francés y proyectos de visión universitaria.\n10-15s (Cierre): Alumnos mirando al frente en el campus. Texto: 'Construye su futuro hoy • Agenda tu visita'."
+          label: 'Apuesta por un mejor futuro',
+          openers: [
+            'Los retos del futuro exigen criterio, constancia y herramientas para enfrentar los retos del mañana.',
+            'Elegir una escuela también es elegir el futuro de tus hijos y prepararlos para cada oportunidad.',
+            'Ser trilingüe crea oportunidades y abre horizontes para el mañana de nuestros estudiantes.'
+          ]
         },
         valores: {
-          hook: "🤝💙 En Colegio Skinner creemos que {TEMA} cobra verdadero sentido cuando se practica con respeto, empatía y trabajo en equipo.",
-          body: "Formamos estudiantes íntegros desde preescolar hasta preparatoria, donde cada actividad de {TEMA} fortalece los principios humanos y la convivencia solidaria de nuestra comunidad.",
-          cta: "📩 Conoce una formación con valores y excelencia. Envíanos un DM y agenda tu recorrido.",
-          hashtags: "#ColegioSkinner #EducaciónConValores #ComunidadSkinner #FormaciónIntegral #CDMX",
-          cover: "{TEMA_UP} CON VALORES Y PRINCIPIOS",
-          sub: "Mentes brillantes, corazones íntegros",
-          location: "Patio de convivencia y aula en mesa redonda colaborativa.",
-          characters: "Alumnos de distintas edades ayudándose mutuamente en {TEMA} y celebrando en equipo.",
-          shotStyle: "Planos medios luminosos y cercanos que resaltan el compañerismo y el respeto.",
-          script: "0-4s (Gancho): Compañeros apoyándose entre sí durante una actividad de {TEMA}.\n4-10s (Desarrollo): Trabajo colaborativo guiado con calidez por el docente.\n10-15s (Cierre): Manos unidas al centro. Texto: 'Valores que duran toda la vida • Colegio Skinner'."
+          label: 'Valores',
+          openers: [
+            'Los valores humanos y el respeto sostienen cada paso en una comunidad que los acompaña desde maternal hasta preparatoria.',
+            'Educar con calidez y principios claros ofrece herramientas para enfrentar los retos del mañana con integridad.',
+            'La formación humana y la excelencia académica caminan juntas en cada etapa escolar.'
+          ]
         },
         disciplina: {
-          hook: "🧭📚 El talento brilla cuando se respalda con constancia: así trabajamos {TEMA} en Colegio Skinner día tras día.",
-          body: "A través de una estructura académica clara, hábitos sólidos y seguimiento continuo desde los primeros años hasta Preparatoria UNAM, nuestros alumnos dominan {TEMA} con seguridad.",
-          cta: "📩 Conoce nuestro método educativo. Envíanos un DM y agenda una cita.",
-          hashtags: "#ColegioSkinner #DisciplinaYExcelencia #PreparaciónSkinner #PreparatoriaUNAM #CDMX",
-          cover: "CONSTANCIA Y ESTRUCTURA EN {TEMA_UP}",
-          sub: "Preparación • Disciplina • Excelencia",
-          location: "Salón de clases ordenado, biblioteca y área práctica.",
-          characters: "Alumnos concentrados practicando {TEMA} paso a paso bajo la guía de su docente.",
-          shotStyle: "Cortes precisos (beat-sync) mostrando concentración, orden y ejecución impecable.",
-          script: "0-3s (Gancho): Plano detalle de preparación y enfoque antes de iniciar {TEMA}.\n3-10s (Desarrollo): Práctica disciplinada y seguimiento puntual del docente.\n10-15s (Cierre): Sonrisa de satisfacción tras lograr el objetivo. Texto: 'Preparación, disciplina y excelencia • Skinner'."
+          label: 'Disciplina',
+          openers: [
+            'Ante los retos del futuro, la preparación es clave y la constancia diaria marca la diferencia.',
+            'Cultivar buenos hábitos ofrece herramientas para que nuestros alumnos comprendan y desarrollen sus habilidades con orden.',
+            'Con profesores que impulsan a nuestros estudiantes a llegar más lejos, la disciplina se convierte en crecimiento.'
+          ]
         },
         alumnos_excelencia: {
-          hook: "🏆✨ Nuestros alumnos siguen demostrando por qué Colegio Skinner es sinónimo de alto rendimiento en {TEMA}.",
-          body: "Cada proyecto, reconocimiento y meta alcanzada en {TEMA} refleja la dedicación de nuestros estudiantes y el respaldo de 40 años de excelencia educativa trilingüe.",
-          cta: "📩 ¿Quieres que el próximo logro sea el de tu hijo? Escríbenos por DM y agenda tu visita.",
-          hashtags: "#ColegioSkinner #AlumnosDeExcelencia #OrgulloSkinner #40AñosSkinner #InscripcionesAbiertas",
-          cover: "ORGULLO SKINNER EN {TEMA_UP}",
-          sub: "Alumnos de excelencia • Resultados reales",
-          location: "Auditorio institucional y área de exhibición de proyectos.",
-          characters: "Alumnos destacados mostrando sus logros, diplomas o proyectos sobresalientes en {TEMA}.",
-          shotStyle: "Planos heroicos en cámara lenta leve (60fps) con aplausos de compañeros y docentes.",
-          script: "0-4s (Gancho): Primer plano de alumno mostrando su resultado o reconocimiento en {TEMA}.\n4-10s (Desarrollo): Aplausos de la comunidad educativa y muestras de proyectos.\n10-15s (Cierre): Foto grupal frente al escudo. Texto: 'El próximo logro puede ser de tu hijo • Agenda tu visita'."
+          label: 'Alumnos de excelencia',
+          openers: [
+            'Nuestros alumnos de excelencia se forman con herramientas que puedan aplicar dentro y fuera del salón de clases.',
+            'Combinamos excelencia académica y una educación trilingüe que abre puertas a nuevas oportunidades.',
+            'Tecnología que impulsa el aprendizaje y formación trilingüe para que cada estudiante alcance su máximo potencial.'
+          ]
         }
+      };
+
+      var formatNames = {
+        reel: 'Reel (Portada + Rodaje)',
+        post: 'Post simple (1 imagen)',
+        carrusel2: 'Carrusel de 2 imágenes',
+        carrusel4: 'Carrusel de 4 imágenes'
       };
 
       var state = {
         topic: 'inscripciones',
         format: 'reel',
         angle: 'academico',
-        variationIndex: 0,
+        permutationStep: 0,
         customTopics: {}
       };
 
@@ -2119,6 +1587,7 @@
       var sumTopic = document.getElementById('sumTopic');
       var sumFormat = document.getElementById('sumFormat');
       var sumAngle = document.getElementById('sumAngle');
+      var mixCounterTag = document.getElementById('mixCounterTag');
 
       var copyBadge = document.getElementById('copyBadge');
       var generatedCopy = document.getElementById('generatedCopy');
@@ -2130,24 +1599,6 @@
       var copyAllBtn = document.getElementById('copyAllBtn');
       var toast = document.getElementById('toast');
 
-      var formatNames = {
-        reel: 'Reel (Portada + Rodaje)',
-        post: 'Post simple (1 imagen)',
-        carrusel2: 'Carrusel de 2 imágenes',
-        carrusel4: 'Carrusel de 4 imágenes'
-      };
-
-      var angleNames = {
-        academico: 'Académico',
-        emocional: 'Emocional y comunidad',
-        mejores_hijos: 'Perspectiva de "Lo mejor para los hijos"',
-        aspiracional: 'Aspiracional, sólo los mejores estudian en Skinner',
-        mejor_futuro: 'Apuesta por un mejor futuro',
-        valores: 'Valores',
-        disciplina: 'Disciplina',
-        alumnos_excelencia: 'Alumnos de excelencia'
-      };
-
       function escapeHtml(str) {
         return String(str)
           .replace(/&/g, '&amp;')
@@ -2157,134 +1608,203 @@
           .replace(/'/g, '&#39;');
       }
 
-      function fillTemplate(text, topicLabel) {
-        return String(text)
-          .replace(/\{TEMA_UP\}/g, topicLabel.toUpperCase())
-          .replace(/\{TEMA\}/g, topicLabel);
+      function capitalizeFirst(str) {
+        if (!str) return '';
+        return str.charAt(0).toUpperCase() + str.slice(1);
       }
 
-      function buildCustomRecipe(topicLabel, angleKey, variationIdx) {
-        var bp = CUSTOM_ANGLE_BLUEPRINTS[angleKey] || CUSTOM_ANGLE_BLUEPRINTS.academico;
-        var openers = ['', '✨ ¡Atención familias CDMX!\n\n', '🦁💡 ¿Sabías cómo trabajamos este pilar en Skinner?\n\n'];
-        var prefix = openers[variationIdx % openers.length];
-
-        var copyText = prefix +
-          fillTemplate(bp.hook, topicLabel) + '\n\n' +
-          fillTemplate(bp.body, topicLabel) + '\n\n' +
-          fillTemplate(bp.cta, topicLabel) + '\n\n' +
-          bp.hashtags;
-
-        return {
-          copy: copyText,
-          reelCover: fillTemplate(bp.cover, topicLabel),
-          reelSub: fillTemplate(bp.sub, topicLabel),
-          reelShoot: {
-            location: fillTemplate(bp.location, topicLabel),
-            characters: fillTemplate(bp.characters, topicLabel),
-            shotStyle: fillTemplate(bp.shotStyle, topicLabel),
-            script: fillTemplate(bp.script, topicLabel)
-          },
-          post: {
-            img: 'Fotografía luminosa de alumnos del Colegio Skinner participando activamente en ' + topicLabel + ' con uniforme oficial y el escudo CS visible.',
-            text: topicLabel.toUpperCase() + ' • FORMACIÓN INTEGRAL COLEGIO SKINNER'
-          },
-          c2: [
-            {
-              img: 'Alumnos explorando y practicando ' + topicLabel + ' acompañados de su docente en un aula luminosa.',
-              text: 'IMPULSAMOS ' + topicLabel.toUpperCase() + ' EN CADA ETAPA'
-            },
-            {
-              img: 'Estudiantes sonriendo con orgullo frente al escudo del Colegio Skinner.',
-              text: 'DE MATERNAL A PREPA UNAM • AGENDA TU VISITA POR DM'
-            }
-          ],
-          c4: [
-            {
-              img: 'Escena inicial atrapante de alumnos viviendo ' + topicLabel + ' en el campus.',
-              text: 'ASÍ SE VIVE ' + topicLabel.toUpperCase() + ' EN SKINNER'
-            },
-            {
-              img: 'Docente brindando acompañamiento cercano y tecnología aplicada a ' + topicLabel + '.',
-              text: 'MÉTODO ESTRUCTURADO Y ACOMPAÑAMIENTO REAL'
-            },
-            {
-              img: 'Integración con idiomas (inglés y francés) y valores comunitarios.',
-              text: 'FORMACIÓN TRILINGÜE CON 40 AÑOS DE RESPALDO'
-            },
-            {
-              img: 'Invitación visual con Leoncio y escudo institucional.',
-              text: 'INSCRIPCIONES ABIERTAS • ENVÍA UN DM HOY'
-            }
-          ]
-        };
-      }
-
-      function getCurrentRecipe() {
-        if (state.customTopics[state.topic]) {
-          var customLabel = state.customTopics[state.topic];
+      function getTopicConfig(topicKey) {
+        if (state.customTopics[topicKey]) {
+          var customLabel = state.customTopics[topicKey];
+          var up = customLabel.toUpperCase();
           return {
             label: customLabel,
-            recipe: buildCustomRecipe(customLabel, state.angle, state.variationIndex)
+            isCustom: true,
+            focusNote: 'Tema personalizado • Estilo tradicional, cálido y humanista',
+            ideas: [
+              'integramos ' + customLabel + ' para brindar herramientas que puedan aplicar dentro y fuera del salón de clases.',
+              'abordamos ' + customLabel + ' con profesores que impulsan a nuestros estudiantes a llegar más lejos.',
+              'a través de ' + customLabel + ' ofrecemos herramientas para que nuestros alumnos comprendan y desarrollen sus habilidades.',
+              'impulsamos ' + customLabel + ' dentro de una comunidad que los acompaña desde maternal hasta preparatoria.'
+            ],
+            ctaPool: [
+              'Ven a conocer el Colegio Skinner y sé parte de nuestra comunidad. Envíanos un DM.',
+              '¡Construimos juntos un futuro lleno de posibilidades! Escríbenos por DM.',
+              'Asegura tu lugar en nuestra comunidad Skinner. Agenda tu visita por DM.'
+            ],
+            hashtags: '#ColegioSkinner #ComunidadSkinner #LaPreparaciónEsClave #FamiliaSkinner #FormaciónTrilingüe',
+            coverBase: up + ' EN COLEGIO SKINNER',
+            subBase: 'Herramientas para los retos del mañana • Skinner',
+            locationPool: [
+              'Salón de clases interior y patio principal del Colegio Skinner.',
+              'Espacio de convivencia y trabajo grupal dentro del plantel.',
+              'Aula luminosa con participación de alumnos y guía docente.'
+            ],
+            characterPool: [
+              'Alumnos con uniforme oficial participando en ' + customLabel + ', docente guía y Leoncio en pantalla como recurso visual.',
+              'Estudiantes trabajando con orden y cercanía junto a su maestra, con Leoncio apareciendo en escena.',
+              'Comunidad escolar compartiendo una jornada formativa en el plantel con Leoncio en toma de apoyo.'
+            ],
+            shotPool: [
+              'Planos medios cálidos con luz natural y cámara suave.',
+              'Encuadres limpios y estables que resaltan el trabajo en equipo y la calidez.',
+              'Transiciones sencillas y naturales acordes a la identidad del colegio.'
+            ],
+            imgPool: [
+              'Fotografía luminosa de alumnos del Colegio Skinner participando en ' + customLabel + ' con uniforme oficial y Leoncio en escena.',
+              'Escena cálida en el aula donde una docente acompaña de cerca a los alumnos en ' + customLabel + '.',
+              'Composición editorial limpia con el tema ' + customLabel + ' y la identidad del Colegio Skinner.'
+            ],
+            slideTexts: [
+              up + ' EN COLEGIO SKINNER',
+              'HERRAMIENTAS PARA LOS RETOS DEL MAÑANA',
+              'CRECER Y CONSTRUIR SU FUTURO EN SKINNER',
+              'AGENDA TU VISITA POR DM'
+            ]
           };
         }
+        return TOPIC_META[topicKey] || TOPIC_META.inscripciones;
+      }
 
-        var topicObj = BASE_DATABASE[state.topic] || BASE_DATABASE.inscripciones;
-        var angleList = topicObj.angles[state.angle] || topicObj.angles.academico;
-        var baseRecipe = angleList[0];
+      function buildPermutation() {
+        var tCfg = getTopicConfig(state.topic);
+        var aCfg = ANGLE_META[state.angle] || ANGLE_META.academico;
+        var step = state.permutationStep;
 
-        if (state.variationIndex % 3 === 1) {
-          var altCopy = '🦁✨ ¡En Colegio Skinner hacemos que cada día cuente!\n\n' + baseRecipe.copy;
-          return {
-            label: topicObj.label,
-            recipe: Object.assign({}, baseRecipe, { copy: altCopy })
-          };
+        var opener = aCfg.openers[step % aCfg.openers.length];
+        var idea1 = tCfg.ideas[step % tCfg.ideas.length];
+        var idea2 = tCfg.ideas[(step + 2) % tCfg.ideas.length];
+        var cta = tCfg.ctaPool[step % tCfg.ctaPool.length];
+
+        var layoutType = step % 5;
+        var copyText = '';
+
+        if (layoutType === 0) {
+          copyText =
+            opener + '\n\n' +
+            'En Colegio Skinner, ' + idea1 + '\n\n' +
+            cta + '\n\n' +
+            tCfg.hashtags;
+        } else if (layoutType === 1) {
+          copyText =
+            capitalizeFirst(idea1) + '\n\n' +
+            opener + ' ' + capitalizeFirst(idea2) + '\n\n' +
+            cta + '\n\n' +
+            tCfg.hashtags;
+        } else if (layoutType === 2) {
+          copyText =
+            opener + '\n\n' +
+            '• ' + capitalizeFirst(idea1) + '\n' +
+            '• ' + capitalizeFirst(idea2) + '\n\n' +
+            cta + '\n\n' +
+            tCfg.hashtags;
+        } else if (layoutType === 3) {
+          copyText =
+            '✨ ' + opener + '\n\n' +
+            'Por eso, ' + idea2 + '\n\n' +
+            '📩 ' + cta + '\n\n' +
+            tCfg.hashtags;
+        } else {
+          copyText =
+            '🌿 ' + capitalizeFirst(idea2) + '\n\n' +
+            opener + '\n\n' +
+            '💙 ' + cta + '\n\n' +
+            tCfg.hashtags;
         }
 
-        if (state.variationIndex % 3 === 2) {
-          var altCopy2 = '📢 Familias CDMX, esto les interesa:\n\n' + baseRecipe.copy;
-          return {
-            label: topicObj.label,
-            recipe: Object.assign({}, baseRecipe, { copy: altCopy2 })
-          };
-        }
+        var coverVariants = [
+          tCfg.coverBase,
+          tCfg.label.toUpperCase() + ' • ' + aCfg.label.toUpperCase(),
+          'COLEGIO SKINNER: ' + tCfg.label.toUpperCase()
+        ];
+
+        var location = tCfg.locationPool[step % tCfg.locationPool.length];
+        var characters = tCfg.characterPool[(step + 1) % tCfg.characterPool.length];
+        var shotStyle = tCfg.shotPool[(step + 2) % tCfg.shotPool.length];
+
+        var scriptVariants = [
+          '0-4s (Apertura): ' + opener + ' Toma cálida en ' + location + '\n' +
+          '4-10s (Desarrollo): ' + characters + ' con ritmo sereno y cercano.\n' +
+          '10-15s (Cierre): ' + cta,
+          '0-3s (Enfoque visual): Leoncio aparece en pantalla saludando con calidez en ' + location + '\n' +
+          '3-10s (Escena en campus): ' + characters + '\n' +
+          '10-15s (Cierre): ' + cta,
+          '0-4s (Mirada principal): ' + capitalizeFirst(idea1) + '\n' +
+          '4-11s (Rodaje en plantel): ' + shotStyle + '\n' +
+          '11-15s (Cierre): ' + cta
+        ];
+
+        var imgMain = tCfg.imgPool[step % tCfg.imgPool.length];
+        var imgAlt = tCfg.imgPool[(step + 1) % tCfg.imgPool.length];
+
+        var slides2 = [
+          {
+            img: imgMain,
+            text: tCfg.slideTexts[step % tCfg.slideTexts.length]
+          },
+          {
+            img: imgAlt,
+            text: tCfg.slideTexts[(step + 1) % tCfg.slideTexts.length]
+          }
+        ];
+
+        var slides4 = [
+          { img: tCfg.imgPool[0], text: tCfg.slideTexts[0] },
+          { img: tCfg.imgPool[1], text: tCfg.slideTexts[1] },
+          { img: tCfg.imgPool[2], text: tCfg.slideTexts[2] },
+          { img: imgMain, text: tCfg.slideTexts[3] }
+        ];
 
         return {
-          label: topicObj.label,
-          recipe: baseRecipe
+          label: tCfg.label,
+          focusNote: tCfg.focusNote,
+          copy: copyText,
+          reelCover: coverVariants[step % coverVariants.length],
+          reelSub: tCfg.subBase + ' • Jarabe: ' + aCfg.label,
+          reelShoot: {
+            location: location,
+            characters: characters,
+            shotStyle: shotStyle,
+            script: scriptVariants[step % scriptVariants.length]
+          },
+          post: {
+            img: imgMain,
+            text: tCfg.slideTexts[step % tCfg.slideTexts.length]
+          },
+          c2: slides2,
+          c4: slides4
         };
       }
 
-      function updateSummary() {
-        var topicName = state.customTopics[state.topic]
-          ? state.customTopics[state.topic]
-          : (BASE_DATABASE[state.topic] ? BASE_DATABASE[state.topic].label : 'Inscripciones');
-        sumTopic.textContent = topicName;
+      function updateSummary(current) {
+        var angleLabel = ANGLE_META[state.angle] ? ANGLE_META[state.angle].label : 'Académico';
+        sumTopic.textContent = current.label;
         sumFormat.textContent = formatNames[state.format];
-        sumAngle.textContent = angleNames[state.angle];
+        sumAngle.textContent = angleLabel;
+        mixCounterTag.textContent = 'Permutación #' + (state.permutationStep + 1) + ' • ' + current.focusNote;
       }
 
       function renderResults() {
-        var current = getCurrentRecipe();
-        var topicLabel = current.label;
-        var recipe = current.recipe;
+        var current = buildPermutation();
+        updateSummary(current);
 
-        copyBadge.textContent = 'COPY PARA ' + formatNames[state.format].split(' ')[0].toUpperCase() + ' • ' + topicLabel.toUpperCase();
-        generatedCopy.textContent = recipe.copy;
+        copyBadge.textContent = 'COPY PARA ' + formatNames[state.format].split(' ')[0].toUpperCase() + ' • ' + current.label.toUpperCase();
+        generatedCopy.textContent = current.copy;
 
         visualOutput.innerHTML = '';
 
         if (state.format === 'reel') {
-          visualHeading.textContent = 'Portada de Reel y Guía de Rodaje en Campus';
-          var shoot = recipe.reelShoot;
+          visualHeading.textContent = 'Portada de Reel y Guía de Grabación';
+          var shoot = current.reelShoot;
           visualOutput.innerHTML =
             '<div class="slide-item">' +
               '<span class="slide-tag reel-tag">🎬 PORTADA DEL REEL (9:16)</span>' +
               '<div class="slide-field"><strong>1. Texto principal para portada:</strong></div>' +
               '<div class="cover-text-preview">' +
                 '<span>COLEGIO SKINNER • REEL COVER</span>' +
-                escapeHtml(recipe.reelCover) +
+                escapeHtml(current.reelCover) +
               '</div>' +
-              '<div class="slide-field" style="margin-top: 8px;"><strong>2. Subtítulo / cintillo inferior:</strong> ' + escapeHtml(recipe.reelSub) + '</div>' +
+              '<div class="slide-field" style="margin-top: 8px;"><strong>2. Subtítulo / cintillo inferior:</strong> ' + escapeHtml(current.reelSub) + '</div>' +
             '</div>' +
             '<div class="slide-item">' +
               '<span class="slide-tag shoot-tag">🎥 QUÉ GRABAR EN INSTALACIONES SKINNER</span>' +
@@ -2294,7 +1814,7 @@
                   escapeHtml(shoot.location) +
                 '</div>' +
                 '<div class="shoot-spec-pill">' +
-                  '<strong>👥 Personajes involucrados</strong>' +
+                  '<strong>👥 Personajes y recursos visuales en pantalla</strong>' +
                   escapeHtml(shoot.characters) +
                 '</div>' +
                 '<div class="shoot-spec-pill">' +
@@ -2312,16 +1832,16 @@
           visualOutput.innerHTML =
             '<div class="slide-item">' +
               '<span class="slide-tag">🖼️ IMAGEN ÚNICA (1080×1350 PX)</span>' +
-              '<div class="slide-field"><strong>Qué imagen generar / fotografiar:</strong> ' + escapeHtml(recipe.post.img) + '</div>' +
+              '<div class="slide-field"><strong>Qué imagen generar / fotografiar:</strong> ' + escapeHtml(current.post.img) + '</div>' +
               '<div class="slide-field"><strong>Texto dentro de la imagen:</strong></div>' +
               '<div class="cover-text-preview">' +
                 '<span>TEXTO EN DISEÑO</span>' +
-                escapeHtml(recipe.post.text) +
+                escapeHtml(current.post.text) +
               '</div>' +
             '</div>';
         } else if (state.format === 'carrusel2') {
           visualHeading.textContent = 'Guión Visual: Carrusel de 2 Imágenes';
-          recipe.c2.forEach(function (slide, idx) {
+          current.c2.forEach(function (slide, idx) {
             var div = document.createElement('div');
             div.className = 'slide-item';
             div.innerHTML =
@@ -2332,7 +1852,7 @@
           });
         } else if (state.format === 'carrusel4') {
           visualHeading.textContent = 'Guión Visual: Carrusel de 4 Imágenes';
-          recipe.c4.forEach(function (slide, idx) {
+          current.c4.forEach(function (slide, idx) {
             var div = document.createElement('div');
             div.className = 'slide-item';
             div.innerHTML =
@@ -2426,16 +1946,14 @@
         topicGroup.appendChild(btn);
 
         state.topic = customId;
-        state.variationIndex = 0;
+        state.permutationStep = 0;
         customTopicInput.value = '';
 
-        updateSummary();
         triggerBlendAnimation();
         renderResults();
         showToast('¡Ingrediente "' + raw + '" añadido y licuado!');
       }
 
-      /* Eventos */
       topicGroup.addEventListener('click', function (e) {
         var btn = e.target.closest('.choice-btn');
         if (!btn) return;
@@ -2445,8 +1963,7 @@
         }
         btn.classList.add('active');
         state.topic = btn.getAttribute('data-topic');
-        state.variationIndex = 0;
-        updateSummary();
+        state.permutationStep = 0;
         triggerBlendAnimation();
         renderResults();
       });
@@ -2469,31 +1986,29 @@
         }
         btn.classList.add('active');
         state.format = btn.getAttribute('data-format');
-        updateSummary();
         triggerBlendAnimation();
         renderResults();
       });
 
       angleSelect.addEventListener('change', function (e) {
         state.angle = e.target.value;
-        state.variationIndex = 0;
-        updateSummary();
+        state.permutationStep = 0;
         triggerBlendAnimation();
         renderResults();
       });
 
       blendBtn.addEventListener('click', function () {
-        state.variationIndex += 1;
+        state.permutationStep += 1;
         triggerBlendAnimation();
         renderResults();
-        showToast('⚡ ¡Mezcla revoltosa actualizada!');
+        showToast('⚡ ¡Permutación creativa licuada!');
       });
 
       remixBtn.addEventListener('click', function () {
-        state.variationIndex += 1;
+        state.permutationStep += 1;
         triggerBlendAnimation();
         renderResults();
-        showToast('🎲 ¡Nueva variación mezclada!');
+        showToast('🎲 ¡Nueva permutación lista!');
       });
 
       copyTextBtn.addEventListener('click', function () {
@@ -2501,28 +2016,27 @@
       });
 
       copyAllBtn.addEventListener('click', function () {
-        var current = getCurrentRecipe();
-        var recipe = current.recipe;
+        var current = buildPermutation();
         var fullText = '=== COPY (' + formatNames[state.format].toUpperCase() + ' • ' + current.label.toUpperCase() + ') ===\n\n' +
-          recipe.copy + '\n\n=== PRODUCCIÓN VISUAL & RODAJE ===\n';
+          current.copy + '\n\n=== PRODUCCIÓN VISUAL & RODAJE ===\n';
 
         if (state.format === 'reel') {
-          var shoot = recipe.reelShoot;
-          fullText += 'Portada Reel: ' + recipe.reelCover +
-            '\nSubtítulo: ' + recipe.reelSub +
+          var shoot = current.reelShoot;
+          fullText += 'Portada Reel: ' + current.reelCover +
+            '\nSubtítulo: ' + current.reelSub +
             '\n\n--- QUÉ GRABAR EN INSTALACIONES SKINNER ---' +
             '\nLocación: ' + shoot.location +
-            '\nPersonajes: ' + shoot.characters +
+            '\nPersonajes y recursos en pantalla: ' + shoot.characters +
             '\nEstilo de toma: ' + shoot.shotStyle +
             '\nGuión sugerido:\n' + shoot.script;
         } else if (state.format === 'post') {
-          fullText += 'Imagen: ' + recipe.post.img + '\nTexto en imagen: ' + recipe.post.text;
+          fullText += 'Imagen: ' + current.post.img + '\nTexto en imagen: ' + current.post.text;
         } else if (state.format === 'carrusel2') {
-          recipe.c2.forEach(function (s, i) {
+          current.c2.forEach(function (s, i) {
             fullText += '\nLámina ' + (i + 1) + ': ' + s.img + ' | Texto: "' + s.text + '"';
           });
         } else if (state.format === 'carrusel4') {
-          recipe.c4.forEach(function (s, i) {
+          current.c4.forEach(function (s, i) {
             fullText += '\nLámina ' + (i + 1) + ': ' + s.img + ' | Texto: "' + s.text + '"';
           });
         }
@@ -2530,7 +2044,6 @@
         copyToClipboard(fullText, '✨ ¡Copy + Producción copiados!');
       });
 
-      updateSummary();
       renderResults();
     })();
   </script>
